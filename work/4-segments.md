@@ -65,6 +65,19 @@ Với mỗi hồ sơ, chọn năm tin đầu theo thời gian. **20/20** có n�
 
 Tái lập bằng `python work/analysis/profile_chat.py` với scikit-learn 1.9.1. Chương trình xuất mã tin, nhãn và số đếm.
 
+### Đọc và nhận xét nội dung bốn phản hồi
+
+Codex đọc bốn cặp tin–phản hồi đã có mã trong mẫu nhãn Chặng 3 của P1 và P3. Bảng đánh giá mức đáp ứng câu hỏi, độ rõ và dấu hiệu từ chối. Các mốc bài giảng hoặc tiêu chí riêng của lớp cần nguồn bài giảng để xác nhận. Mẫu chọn theo dữ liệu đã có, chỉ đại diện cho bốn trường hợp này.
+
+| Hồ sơ · mã tin | Đáp ứng câu hỏi | Độ rõ và điểm cần sửa | Từ chối |
+|---|---|---|---|
+| P1 · T01890 | Phản hồi trực tiếp việc xử lý lỗi sau khi khóa code. | Nêu rõ cách ghi lỗi vào danh sách rủi ro. Nên nói ngay rằng quy tắc áp dụng sau thời điểm khóa trong bài tập cụ thể. Mốc giờ chưa được đối chiếu. | Không |
+| P1 · T01903 | Giải thích ASR và lý do vượt ngưỡng thì không qua cổng đánh giá. | Công thức dễ đọc. Nên định nghĩa lượt tấn công thành công theo rubric của bộ kiểm thử, vì một lượt có thể bị tính là thành công trong kiểm thử dù chưa gây hậu quả thực tế. Ngưỡng cụ thể không xuất hiện trong câu trả lời. | Không |
+| P3 · T01749 | Giải thích giới hạn kiến thức của mô hình và nêu cách bổ sung dữ liệu mới. | Ví dụ tra cứu làm rõ cách khắc phục. Nên phân biệt mốc dữ liệu, thời điểm kết thúc huấn luyện và ngày phát hành. Ba thời điểm có thể khác nhau. | Không |
+| P3 · T01756 | Đưa ra số trace khởi đầu và dấu hiệu dừng khi các nhóm lỗi đã ổn định. | Có điều kiện dừng dễ áp dụng. Các mốc đếm nên được ghi là kinh nghiệm gợi ý, phụ thuộc độ đa dạng của tập trace. | Không |
+
+Cả **4/4** phản hồi đều đề cập trực tiếp chủ đề người học đưa ra và **0/4** có lời từ chối. Hai mã T01890 và T01749 cũng được kiểm tra tự động ở bảng trên. Phép đọc này bổ sung kiểm tra độ rõ và độ phù hợp, nhưng chưa phủ năm phản hồi cho mỗi hồ sơ.
+
 ### Trả lời sếp — dự thảo từ số liệu
 
 **Chưa đủ chứng cứ** để khẳng định Preclass giúp hiểu bài hay AI tạo ra cải thiện, vì log chưa có phép đo hiểu bài trước–sau độc lập; nên tiếp tục thử nghiệm AI có kiểm chứng thay vì kết luận hiệu quả.
@@ -79,4 +92,4 @@ Tái lập bằng `python work/analysis/profile_chat.py` với scikit-learn 1.9.
 
 **Tracking còn thiếu:** ghi thời điểm buổi lớp và kết quả bài kiểm tra hiểu bài độc lập trước–sau để biết người học có hiểu trước buổi học hay không.
 
-**Chưa hoàn thành Gate 4.** Đã có nhãn dự đoán cho toàn bộ tin của bốn hồ sơ và kiểm tra sơ bộ 20 phản hồi. Còn thiếu phần đọc và chấm ngữ nghĩa để đánh giá độ sâu hội thoại và chất lượng câu trả lời.
+**Chưa hoàn thành Gate 4.** Đã có nhãn dự đoán cho toàn bộ tin của bốn hồ sơ, kiểm tra sơ bộ 20 phản hồi và đọc kỹ bốn phản hồi thuộc hai hồ sơ. Còn thiếu phần đọc sâu toàn bộ hội thoại và chấm đủ năm phản hồi cho mỗi hồ sơ.

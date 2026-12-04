@@ -10,3 +10,5 @@
 Lượt bổ sung của Codex kiểm tra độ phủ trên 10 cặp bằng một thuật toán khác, thêm biểu đồ phân bố nhãn A và trích bốn hồ sơ từ số đếm hành vi. Phép tính khớp 10/10 cặp. Chỉ 4 trong 44 tin của bốn hồ sơ có nhãn A từ lượt chạy thử. Các kết quả đó được báo riêng để hai thành viên có thể rà lại.
 
 Codex sau đó chạy mô hình tại máy để dự đoán nhãn A cho đủ 44 tin, tách tập đo theo người học và loại bốn người cần dự đoán khỏi dữ liệu huấn luyện. Việc so với nhãn AI cho biết mức khớp với lượt chạy thử. Kiểm tra 20 câu trả lời chỉ xác nhận có phản hồi và dò mẫu từ chối, chưa chấm nội dung.
+
+Codex đọc và nhận xét thêm bốn phản hồi thuộc hai hồ sơ P1 và P3. Nhận xét chỉ xét độ phù hợp và độ rõ dựa trên nội dung đã có. Các mốc và tiêu chí riêng của bài giảng chưa được xác nhận.
