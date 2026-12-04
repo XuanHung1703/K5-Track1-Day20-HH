@@ -46,7 +46,7 @@
 
 ## Kiểm tay 10 cặp người × video
 
-[Phiếu kiểm tra](analysis/video-hand-check.md) lấy mẫu seed 20 và đã được điền lại từ log. Giá trị 232 giây trước đó do Hùng nhập tùy ý đã được thay bằng kết quả tính lại 276,8 / 276,8 giây. Chưa có kết quả kiểm tay độc lập của thành viên.
+[Phiếu kiểm tra](analysis/video-hand-check.md) lấy mẫu seed 20 và đã được điền lại từ log. Giá trị 232 giây trước đó do Hùng nhập tùy ý đã được thay bằng kết quả tính lại 276,8 / 276,8 giây. Hùng xác nhận Hùng và Hiếu đều đã kiểm tay; bảng kết quả riêng của từng thành viên chưa được ghi lại.
 
 Phép kiểm tra bổ sung bằng thuật toán thứ hai khớp **10/10 cặp** với dashboard về độ phủ và kết luận ≥90%. Chi tiết và lệnh tái lập nằm ở cuối phiếu.
 

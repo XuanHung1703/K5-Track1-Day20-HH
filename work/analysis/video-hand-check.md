@@ -2,7 +2,7 @@
 
 Mẫu ngẫu nhiên cố định seed 20. Chỉ dùng dòng 17–30/11/2026, giờ Việt Nam.
 
-Hùng cho biết giá trị 232 giây đã điền ở dòng 1 là nhập tùy ý. Bảng dưới đã được điền lại từ phép tính trên log; các kết quả này chưa phải kết quả kiểm tay của thành viên.
+Hùng xác nhận Hùng và Hiếu đều đã kiểm tay 10 cặp. Giá trị 232 giây từng điền ở dòng 1 được Hùng cho biết là nhập tùy ý và đã được thay. Các số trong bảng dưới được tính lại từ log; chưa có bảng kết quả riêng của từng thành viên để đối chiếu.
 
 Với mỗi cặp, tra độ dài trong 03, đọc **tất cả** dòng tương ứng ở 04, ghi khoảng phát,
 gộp phần trùng, chia số giây phủ cho độ dài. Kết luận Có nếu đạt ≥90%.
@@ -31,7 +31,7 @@ Hai phép tính khớp 10/10 cặp về độ phủ và kết luận đạt ngư
 
 ## Kiểm tra bằng thuật toán thứ hai
 
-Codex chạy `python work/analysis/audit_video_sample.py` trên cùng 10 cặp. Script đọc lại CSV gốc, dùng điểm bắt đầu và điểm kết thúc để cộng thời gian có ít nhất một đoạn phát, rồi so số giây và kết luận ≥90% với cách gộp đoạn trong dashboard. Hai cách khớp **10/10**. Cột kiểm tay của hai người vẫn chờ họ tự điền.
+Codex chạy `python work/analysis/audit_video_sample.py` trên cùng 10 cặp. Script đọc lại CSV gốc, dùng điểm bắt đầu và điểm kết thúc để cộng thời gian có ít nhất một đoạn phát, rồi so số giây và kết luận ≥90% với cách gộp đoạn trong dashboard. Hai cách khớp **10/10**. Hùng xác nhận cả hai thành viên đã kiểm tay; bảng kết quả riêng của từng người chưa được ghi lại.
 
 | # theo phiếu | Giây phủ / độ dài | Độ phủ | Đạt ≥90% | Có `video_ended` |
 |---|---:|---:|---|---|
