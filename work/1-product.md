@@ -20,7 +20,15 @@ Trợ lý đã dùng tài khoản đang mở để hỏi Snoop về dự đoán 
 
 Trợ lý cũng thử viết về AI, machine learning và LLM trong Sổ hiểu bài. Snoop trả “Hiểu tốt” và gợi ý phân biệt LLM với chatbot và toàn bộ AI tạo sinh. Đây là thao tác của trợ lý, không phải bằng chứng Hùng hoặc Hiếu đã tự trải nghiệm.
 
-**Còn thiếu:** Mỗi người tự trải nghiệm theo đề, ảnh chụp câu hỏi và phản hồi Snoop cùng nhận xét của người thực hiện.
+### Trải nghiệm trên tài khoản của Hùng do trợ lý thực hiện
+
+- Ngày 04/12/2026, trợ lý phát bài Ngày 1 đến mốc 03:45; đồng hồ phát hiển thị tiến độ, không chứng minh Hùng đã tự xem hoặc nghe.
+- Trợ lý trả lời bạn học AI Naveen: phân loại email rác và tạo ảnh là hai tác vụ khác nhau. Naveen tiếp tục hỏi về một hệ có thể làm nhiều tác vụ; sau đó Snoop phản hồi trong cuộc trao đổi.
+- Câu hỏi Snoop về cách LLM dự đoán token và phản hồi của Snoop được ghi lại trong ảnh dưới đây. Đánh giá của trợ lý: phản hồi giúp nắm ý dự đoán token và nguy cơ sai; phần nói mô hình không tra sự thật chỉ nên áp dụng cho mô hình thuần, vì một hệ thống có thể bổ sung truy xuất.
+
+![Câu hỏi và phản hồi Snoop trên tài khoản của Hùng](img/snoop-hung.jpg)
+
+**Còn thiếu:** Hùng tự xem lại và ghi nhận xét của mình; Hiếu tự trải nghiệm, bổ sung ảnh và nhận xét riêng. Cả hai cần xác nhận các phần chung.
 
 ## Core Action Card
 
