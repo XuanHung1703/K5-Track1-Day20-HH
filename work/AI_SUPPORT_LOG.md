@@ -23,6 +23,6 @@ Cập nhật tiếp theo: Codex bổ sung prompt v2 và rà 15 tin cuối. Lư�
 
 Codex kiểm tra lại hai ảnh minh họa và phát hiện chúng hiển thị cùng một màn hình; liên kết ảnh bị sai phần mở rộng đã được sửa. Codex rà cách diễn giải mẫu số của hai chỉ số video và AI dựa trên các số đã có, và chạy 13 phép thử mã thành công. Lượt rà mẫu số không phải kiểm toán độc lập từ dữ liệu gốc.
 
-Hùng xác nhận đã đọc bốn hồ sơ, cho biết Hiếu cũng đã đọc và cho biết đã kiểm tay video. Phiếu hiện có một giá trị 232 giây cần đối chiếu với kết quả 276,8 giây của phép tính trên log, các ô kết luận khác chưa được điền.
+Hùng xác nhận đã đọc bốn hồ sơ và cho biết Hiếu cũng đã đọc. Hùng cho biết giá trị kiểm tay 232 giây từng điền là nhập tùy ý. Phiếu đã được điền lại bằng kết quả tính từ log; chưa có kiểm tay độc lập của thành viên.
 
 Hùng xác nhận đã đọc và đồng ý với 30 nhãn cột người 1. Theo Hùng, Hiếu cũng đã đọc và đồng ý với nhãn ở cột người 2. Hai cột được AI điền trước lượt rà này; xem chi tiết và giới hạn trong `3-labeling/agreement.md`.

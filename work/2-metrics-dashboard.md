@@ -46,7 +46,7 @@
 
 ## Kiểm tay 10 cặp người × video
 
-[Phiếu kiểm tay](analysis/video-hand-check.md) đã lấy mẫu seed 20. Hùng cho biết đã kiểm tay. Phiếu hiện ghi 232 giây cho cặp đầu, còn phép tính từ log cho 276,8 / 276,8 giây; các kết luận khác chưa được ghi trong phiếu nên chưa tính được số khớp kiểm tay.
+[Phiếu kiểm tra](analysis/video-hand-check.md) lấy mẫu seed 20 và đã được điền lại từ log. Giá trị 232 giây trước đó do Hùng nhập tùy ý đã được thay bằng kết quả tính lại 276,8 / 276,8 giây. Chưa có kết quả kiểm tay độc lập của thành viên.
 
 Phép kiểm tra bổ sung bằng thuật toán thứ hai khớp **10/10 cặp** với dashboard về độ phủ và kết luận ≥90%. Chi tiết và lệnh tái lập nằm ở cuối phiếu.
 
