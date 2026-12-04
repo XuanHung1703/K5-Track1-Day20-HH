@@ -48,7 +48,7 @@
 
 [Phiếu kiểm tra](analysis/video-hand-check.md) lấy mẫu seed 20 và đã được điền lại từ log. Giá trị 232 giây trước đó do Hùng nhập tùy ý đã được thay bằng kết quả tính lại 276,8 / 276,8 giây. Hùng xác nhận Hùng và Hiếu đều đã kiểm tay; bảng kết quả riêng của từng thành viên chưa được ghi lại.
 
-Phép kiểm tra bổ sung bằng thuật toán thứ hai khớp **10/10 cặp** với dashboard về độ phủ và kết luận ≥90%. Chi tiết và lệnh tái lập nằm ở cuối phiếu.
+Phép kiểm tra bổ sung bằng thuật toán thứ hai khớp **10/10 cặp** với dashboard về độ phủ và kết luận ≥90%. Trong mẫu 10 cặp, **6 đạt** ngưỡng và **4 không đạt**. Số khớp này so sánh hai phép tính từ log. Chi tiết và lệnh tái lập nằm ở cuối phiếu.
 
 ## Đối chiếu với AI
 

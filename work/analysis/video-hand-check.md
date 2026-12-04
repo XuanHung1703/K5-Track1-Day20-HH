@@ -27,7 +27,7 @@ Sau khi điền xong, chạy từ thư mục repo:
 PYTHONPATH=work/analysis python3 -c 'from pathlib import Path; from pprint import pprint; from preclass import summarize; pprint(summarize(Path("data"))["manual_review"])'
 ```
 
-Hai phép tính khớp 10/10 cặp về độ phủ và kết luận đạt ngưỡng.
+**Kết quả đối chiếu:** 10/10 cặp khớp dashboard về độ phủ và kết luận đạt ngưỡng. Trong mẫu, 6 cặp đạt ≥90% và 4 cặp không đạt. Đây là kết quả của hai phép tính từ log, không phải số khớp được tính từ bảng kết quả kiểm tay riêng của hai thành viên.
 
 ## Kiểm tra bằng thuật toán thứ hai
 
