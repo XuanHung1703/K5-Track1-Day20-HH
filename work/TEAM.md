@@ -3,7 +3,7 @@
 | | Họ tên | GitHub |
 |---|---|---|
 | Người 1 | Nguyễn Xuân Hùng | XuanHung1703 |
-| Người 2 | Hiếu (bổ sung họ tên) | Chưa xác nhận |
+| Người 2 | Bùi Quang Hiếu | hieuwwww |
 
 ## Phân công dự kiến
 

@@ -31,7 +31,8 @@ def evaluate(sheet, predictions):
         print('Agreement is pending until every message has two human labels and a consensus label.')
         return
 
-    print(f'Human agreement: {sum(row[first] == row[second] for row in pairs)}/{len(pairs)}')
+    print('Label provenance must be verified separately. The current worksheet contains AI-generated labels.')
+    print(f'Agreement between worksheet columns: {sum(row[first] == row[second] for row in pairs)}/{len(pairs)}')
     correct = sum(row[consensus] == predicted[row['ma_tin']] for row in finalized)
     print(f'AI v1 vs consensus: {correct}/{len(finalized)}')
     confusion = Counter((row[consensus], predicted[row['ma_tin']]) for row in finalized)
