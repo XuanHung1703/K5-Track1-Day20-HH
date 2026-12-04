@@ -8,3 +8,5 @@
 | 4 | Codex: viết và chạy mã phân nhóm theo hành vi, thêm phần C vào dashboard, viết dự thảo trả lời sếp. | Nhóm chủ động theo số ngày, tin và viết sổ không chứng minh học sâu; mẫu nút không xác định chắc tin tự gõ; chưa đọc sâu 4 pro user. | Cần hai thành viên kiểm tra luật nhóm và làm những phần đọc, đánh giá còn thiếu; không báo đã hoàn thành Gate 4. |
 
 Lượt bổ sung của Codex kiểm tra độ phủ trên 10 cặp bằng một thuật toán khác, thêm biểu đồ phân bố nhãn A và trích bốn hồ sơ từ số đếm hành vi. Phép tính khớp 10/10 cặp. Chỉ 4 trong 44 tin của bốn hồ sơ có nhãn A từ lượt chạy thử. Các kết quả đó được báo riêng để hai thành viên có thể rà lại.
+
+Codex sau đó chạy mô hình tại máy để dự đoán nhãn A cho đủ 44 tin, tách tập đo theo người học và loại bốn người cần dự đoán khỏi dữ liệu huấn luyện. Việc so với nhãn AI cho biết mức khớp với lượt chạy thử. Kiểm tra 20 câu trả lời chỉ xác nhận có phản hồi và dò mẫu từ chối, chưa chấm nội dung.

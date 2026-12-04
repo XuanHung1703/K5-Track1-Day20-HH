@@ -32,7 +32,38 @@ Chọn từ nhóm chủ động tiềm năng có tên nhóm lớp, sau khi loạ
 - **Hai kiểu sử dụng AI và sổ.** P1 trả lời bạn học AI 8 lần và không có ý viết trong sổ. P3 trả lời 1 lần và có 3 ý viết. Cả hai đều có ví dụ về câu tự hỏi trong mẫu, lần lượt T01903 và T01756. Mức độ sử dụng sổ và bàn luận không nhất thiết đi cùng nhau trong bốn hồ sơ này.
 - **Một người có thể gửi các tin có độ sâu khác nhau.** Mẫu nhỏ bắt được cả đáp ngắn của P1 (T01890) và nêu lập luận của P3 (T01749). Cả hai người cũng có tin tự hỏi. Các nhãn do AI gắn vẫn cần được rà trước khi dùng để đánh giá độ sâu của từng người.
 
-Hai người dùng còn lại không có tin trong mẫu nhãn. Tính chung, chỉ **4/44 tin** của bốn hồ sơ đã có nhãn A thử nghiệm. Chưa đủ dữ liệu đã đọc để kết luận về độ sâu, mục đích hỏi, hoặc chất lượng các câu trả lời.
+### Phân loại cả 44 tin bằng mô hình chạy tại máy
+
+Mô hình hồi quy logistic dùng đặc trưng ký tự TF-IDF, kênh, loại tin và lời AI được phản hồi nếu có. Hai mẫu câu nút đã biết luôn được gắn `bam_nut`. Dữ liệu huấn luyện lấy từ nhãn AI thử nghiệm Chặng 3. Loại toàn bộ tin thuộc bốn người được phân tích, rồi chia theo người học với seed 20. Tập huấn luyện có 225 tin và tập giữ lại có 69 tin. Sau phép so sánh, mô hình được huấn luyện lại trên toàn bộ 294 tin còn lại để dự đoán bốn hồ sơ.
+
+| Cách dự đoán | Khớp nhãn AI trên 69 tin giữ lại | Macro-F1 |
+|---|---:|---:|
+| Luôn đoán nhãn phổ biến nhất (`tu_hoi`) | 32/69 (46,4%) | 0,091 |
+| Mô hình tại máy và luật mẫu nút | 53/69 (76,8%) | 0,599 |
+
+Độ khớp này dùng nhãn AI làm mốc tham chiếu. Tập giữ lại chỉ có hai tin `hoi_sau` và ba tin `neu_y_rieng`, nên kết quả của các nhãn hiếm còn thiếu chắc chắn.
+
+| Hồ sơ | Tự hỏi | Đáp ngắn | Cộc lốc | Bấm nút | Hỏi sâu | Nêu ý riêng |
+|---|---:|---:|---:|---:|---:|---:|
+| P1 | 4 | 5 | 1 | 0 | 0 | 3 |
+| P2 | 3 | 3 | 1 | 0 | 1 | 0 |
+| P3 | 11 | 1 | 1 | 0 | 0 | 1 |
+| P4 | 1 | 1 | 3 | 2 | 0 | 2 |
+
+Không có dự đoán `ngoai_bai` trong bốn hồ sơ. Ví dụ về bất đồng: T01890 được lượt AI ban đầu gắn `dap_ngan` còn mô hình tại máy gắn `tu_hoi`. Do vậy dùng số đếm để tìm tin cần đọc kỹ, chưa dùng để kết luận ai học sâu.
+
+### Kiểm tra sơ bộ 20 câu trả lời AI
+
+Với mỗi hồ sơ, chọn năm tin đầu theo thời gian. **20/20** có nội dung phản hồi. Không có câu nào khớp các cụm từ từ chối đã tìm. Phép kiểm tra chuỗi có thể bỏ sót cách diễn đạt khác và chưa chấm nội dung theo các tiêu chí đúng, rõ, hoặc từ chối nhầm.
+
+| Hồ sơ | Mã tin được kiểm tra |
+|---|---|
+| P1 | T01889, T01890, T01891, T01892, T01893 |
+| P2 | T01652, T01653, T01725, T01726, T01727 |
+| P3 | T01749, T01750, T01752, T01753, T01754 |
+| P4 | T01765, T01766, T01767, T01768, T01769 |
+
+Tái lập bằng `python work/analysis/profile_chat.py` với scikit-learn 1.9.1. Chương trình xuất mã tin, nhãn và số đếm.
 
 ### Trả lời sếp — dự thảo từ số liệu
 
@@ -48,4 +79,4 @@ Hai người dùng còn lại không có tin trong mẫu nhãn. Tính chung, ch�
 
 **Tracking còn thiếu:** ghi thời điểm buổi lớp và kết quả bài kiểm tra hiểu bài độc lập trước–sau để biết người học có hiểu trước buổi học hay không.
 
-**Chưa hoàn thành Gate 4.** Còn thiếu nhãn trên toàn bộ hội thoại của bốn hồ sơ và chấm năm câu trả lời AI cho mỗi người. Hai nhận xét hiện dựa trên số liệu hành vi và phần tin đã có nhãn thử.
+**Chưa hoàn thành Gate 4.** Đã có nhãn dự đoán cho toàn bộ tin của bốn hồ sơ và kiểm tra sơ bộ 20 phản hồi. Còn thiếu phần đọc và chấm ngữ nghĩa để đánh giá độ sâu hội thoại và chất lượng câu trả lời.

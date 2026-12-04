@@ -11,7 +11,7 @@ from preclass import START, END, EXCLUDED, activity_days, button_proxy, coverage
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def calculate(include_profiles=False):
+def calculate(include_profiles=False, include_profile_messages=False):
     raw = {}
     for path in sorted((ROOT / 'data').glob('0*.csv')):
         with path.open(encoding='utf-8-sig', newline='') as f:
@@ -61,7 +61,7 @@ def calculate(include_profiles=False):
     for index, u in enumerate(selected, 1):
         messages = [row for row in data['05'] if row['ma_hv'] == u]
         labeled = [(row['ma_tin'], labels[row['ma_tin']]) for row in messages if row['ma_tin'] in labels]
-        profiles.append({
+        profile = {
             'profile': f'P{index}',
             'days': len(active[u]),
             'complete_pairs': completed[u],
@@ -70,7 +70,10 @@ def calculate(include_profiles=False):
             'button_like': len(messages) - other_chat[u],
             'replies': reply[u],
             'labeled_sample': labeled,
-        })
+        }
+        if include_profile_messages:
+            profile['messages'] = sorted(messages, key=lambda r: (r['thoi_diem_vn'], r['ma_tin']))
+        profiles.append(profile)
     return profiles
 
 
