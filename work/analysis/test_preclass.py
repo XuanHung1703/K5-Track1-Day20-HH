@@ -3,6 +3,7 @@ from pathlib import Path
 import unittest
 
 from preclass import activity_days, coverage, eligible_for_next_week, summarize
+from chat_sample import read_csv, sample_ids
 from segments import calculate
 from render_dashboard import export_dashboard, export_manual_sample
 import json
@@ -33,6 +34,14 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 class MetricsTest(unittest.TestCase):
+    def test_chat_sample_excludes_internal_and_is_reproducible(self):
+        sample = sample_ids()
+        self.assertEqual(sample, sample_ids())
+        self.assertEqual(len(set(sample)), 300)
+        roster = {r['ma_hv']: r['nhom_lop'] for r in read_csv(ROOT / 'data/01_learners.csv')}
+        messages = {r['ma_tin']: r['ma_hv'] for r in read_csv(ROOT / 'data/05_tutor_chat.csv')}
+        self.assertTrue(all(roster[messages[i]] not in {'dev', 'labcoach-k3'} for i in sample))
+
     def test_segments_cover_all_active_people(self):
         segments = calculate()
         self.assertEqual(sum(row['people'] for row in segments.values()), 314)
