@@ -39,7 +39,7 @@ class MetricsTest(unittest.TestCase):
         self.assertEqual(len(labeled), 300)
         self.assertEqual({row['ma_tin'] for row in labeled}, set(sample_ids()))
         allowed_a = {'coc_loc', 'ngoai_bai', 'bam_nut', 'dap_ngan', 'tu_hoi', 'hoi_sau', 'neu_y_rieng'}
-        allowed_b = {'hieu_khai_niem', 'vi_du_ung_dung', 'lam_bai', 'phan_hoi_thao_luan', 'dinh_huong_lop', 'tai_khoan_ky_thuat', 'khac'}
+        allowed_b = {'hieu_khai_niem', 'vi_du_ung_dung', 'lam_bai', 'phan_hoi_thao_luan', 'dinh_huong_lop', 'tai_khoan_ky_thuat', 'thu_nghiem_tro_ly', 'khac'}
         self.assertTrue(all(row['nhan_A'] in allowed_a and row['nhan_B'] in allowed_b for row in labeled))
         from preclass import button_proxy
         source = {row['ma_tin']: row for row in read_csv(ROOT / 'data/05_tutor_chat.csv')}

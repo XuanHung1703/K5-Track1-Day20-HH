@@ -36,7 +36,7 @@ Codex gắn nhãn [300 tin mẫu](labels.csv) và [30 tin phiếu](model-hand-v1
 | `neu_y_rieng` | 18 | 6,0% |
 | `hoi_sau` | 6 | 2,0% |
 
-Nhãn B: `hieu_khai_niem` 136, `khac` 53, `phan_hoi_thao_luan` 38, `dinh_huong_lop` 28, `lam_bai` 26, `vi_du_ung_dung` 14, `tai_khoan_ky_thuat` 5. `khac` là 17,7%, chưa đạt mục tiêu bộ B. Lượt mẫu ban đầu thiếu tin trước; chỉ 11 trường hợp nghi hỏi tiếp được bổ sung ngữ cảnh, trong đó sửa 6 nhãn. Phân bố này là **thử nghiệm chưa được xác thực**, có thể bỏ sót tin hỏi sâu và sai nhãn khác.
+Nhãn B ban đầu: `hieu_khai_niem` 136, `khac` 53, `phan_hoi_thao_luan` 38, `dinh_huong_lop` 28, `lam_bai` 26, `vi_du_ung_dung` 14, `tai_khoan_ky_thuat` 5. Sau khi rà hai tin thuộc mẫu thiết kế, `labels.csv` có 51/300 tin `khac` (17%) và 2 tin `thu_nghiem_tro_ly`. Trên 50 tin thiết kế, `khac` giảm từ 6/50 xuống 4/50 (8%). Chưa rà lại toàn bộ 300 tin theo nhãn mới. Lượt mẫu ban đầu thiếu tin trước; chỉ 11 trường hợp nghi hỏi tiếp được bổ sung ngữ cảnh, trong đó sửa 6 nhãn. Phân bố này là **thử nghiệm chưa được xác thực**, có thể bỏ sót tin hỏi sâu và sai nhãn khác.
 
 Chưa có độ khớp của hai lượt gắn nhãn mù độc lập và chưa xác nhận ba lỗi bằng nhãn chốt của hai thành viên. Bảng nhầm lẫn và phép so sánh v1/v2 thăm dò với nhãn tham chiếu AI được trình bày bên dưới; chúng không đo độ chính xác với nhãn người độc lập.
 

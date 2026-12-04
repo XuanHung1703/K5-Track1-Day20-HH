@@ -1,5 +1,5 @@
 ma_tin,nhan_A,nhan_B
-T00751,ngoai_bai,khac
+T00751,ngoai_bai,thu_nghiem_tro_ly
 T01197,tu_hoi,dinh_huong_lop
 T00471,hoi_sau,hieu_khai_niem
 T01474,bam_nut,hieu_khai_niem
@@ -8,7 +8,7 @@ T00152,tu_hoi,vi_du_ung_dung
 T01820,bam_nut,hieu_khai_niem
 T01801,bam_nut,hieu_khai_niem
 T00349,coc_loc,khac
-T00478,ngoai_bai,khac
+T00478,ngoai_bai,thu_nghiem_tro_ly
 T00642,hoi_sau,vi_du_ung_dung
 T01440,dap_ngan,phan_hoi_thao_luan
 T02078,tu_hoi,dinh_huong_lop

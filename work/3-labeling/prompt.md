@@ -43,6 +43,8 @@ Use the need expressed, not an invented motivation; note uncertainty briefly.
 
 Các bổ sung sau được viết sau khi đã chạy v1 và v2. Chưa áp dụng cho các kết quả đã lưu.
 
+Khi chạy lại bộ B đã điều chỉnh, bổ sung nhãn `thu_nghiem_tro_ly` cho yêu cầu thử khả năng, danh tính hoặc giới hạn của trợ giảng. Phân biệt với câu hỏi thực sự nhằm hiểu nội dung học. Hiện chỉ có hai tin T00478 và T00751 được rà và đổi nhãn B, chưa chạy lại toàn bộ mẫu 300 tin.
+
 ```text
 Apply these tie-breakers in order:
 1. An exact known button template or an unmodified copied prompt is bam_nut;
