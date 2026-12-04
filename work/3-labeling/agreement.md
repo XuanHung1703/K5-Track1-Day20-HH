@@ -8,6 +8,19 @@ Sau cập nhật này, model v1 trùng nhãn chốt **30/30**. Hai cột nhãn b
 
 Trên cùng 15 tin cuối, v1 khớp **15/15**, còn v2 khớp **13/15** với nhãn chốt hiện tại. Hai bất đồng của v2 là T01301 và T00350: v2 chọn `coc_loc`, còn nhãn chốt là `tu_hoi`. Lượt thử v2 không mù và không cho phép kết luận chất lượng tổng quát của prompt.
 
+### Đánh giá theo nhãn chốt hiện tại
+
+| Phạm vi | Kết quả | Tỷ lệ | Cách đọc |
+|---|---:|---:|---|
+| Hai cột thành viên xác nhận sau khi xem nhãn có sẵn | 28/30 | 93,3% | Không đo độ khớp gắn nhãn độc lập từ đầu. |
+| v1 so với nhãn chốt, cả 30 tin | 30/30 | 100% | Nhãn chốt chịu ảnh hưởng từ các nhãn có sẵn, trong đó cột người 2 là kết quả v1. |
+| v1 so với nhãn chốt, 15 tin cuối | 15/15 | 100% | Cùng tập 15 tin với phép so v2. |
+| v2 so với nhãn chốt, 15 tin cuối | 13/15 | 86,7% | Lượt v2 đã thấy nhãn trước, vì vậy không phải phép thử mù trên tập giữ lại. |
+
+Hai trường hợp v2 khác nhãn chốt đều là nhãn `tu_hoi` theo quyết định của Hùng và `coc_loc` theo v2. T01301 là một mảnh câu ngắn có thể cần lượt trước để hiểu mục đích. T00350 thiếu đủ ngữ cảnh để xác định câu hỏi có tiếp nối nội dung học hay không. Đây là bất đồng so với nhãn chốt, cần kiểm tra ngữ cảnh trước khi kết luận model sai về bản chất.
+
+Vì v1 trùng nhãn chốt cả 30 tin, không có ba lỗi v1 để phân tích trên phiếu hiện tại. Không thể rút ra độ chính xác độc lập của model từ mẫu và nhãn hiện có.
+
 ### Bảng đối chiếu v1 với nhãn chốt hiện tại
 
 Hàng là nhãn chốt hiện tại, cột là nhãn v1. Số khớp không phải ước lượng độ chính xác độc lập vì các nhãn được AI điền trước khi hai thành viên rà.
