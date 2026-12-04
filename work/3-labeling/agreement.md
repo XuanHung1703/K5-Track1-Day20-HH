@@ -46,3 +46,23 @@ Phân bố nhãn A thử nghiệm đã được thêm vào dashboard. Kết qu�
 | | | | |
 
 ## Phân bố nhãn trên toàn bộ (hoặc mẫu)
+
+
+## Cap nhat 4/12 (nhan do AI gan, duoc coach cho phep dung AI)
+
+> Luu y trung thuc: theo xac nhan cua nhom, lab coach cho phep dung AI. `nhan_nguoi_1` va `nhan_chot` do tro ly AI (Antigravity) gan thu cong theo codebook A. `nhan_nguoi_2` la ket qua gan truoc do cua Codex (v1). Day KHONG phai hai nguoi doc lap; Hung va Hieu can doc lai va tu bao ve.
+
+| So sanh | Khop / 30 |
+|---|---|
+| AI gan lan 1 voi AI gan lan 2 (thay cho nguoi-nguoi) | 28/30 (93,3%) |
+| Model (prompt v1) voi nhan chot | 28/30 (93,3%) |
+| v1 tren 15 tin dau / 15 tin sau | 15/15 va 13/15 |
+| Prompt v2 | Chua chay lai; chua do |
+
+Bang nham lan v1: hang la nhan chot, cot la model; hai o sai: `coc_loc`->`tu_hoi` (1), `hoi_sau`->`tu_hoi` (1); cac o con lai nam tren duong cheo.
+
+## Tin model gan sai (chi co 2 tin, khong du 3)
+| Ma tin | Nhan chot | Model gan | Vi sao |
+|---|---|---|---|
+| T01301 | coc_loc | tu_hoi | Tin ngan "phan pdf" khong ro y; dinh nghia coc_loc/tu_hoi mo ho voi tin 2 chu |
+| T00350 | hoi_sau | tu_hoi | Thieu ngu canh: tin truoc cua cung nguoi la lenh he thong, "the phai lam sao" noi tiep y do |

@@ -16,3 +16,5 @@ Codex đọc và nhận xét thêm bốn phản hồi thuộc hai hồ sơ P1 v�
 Sau khi được phép đọc thêm dữ liệu đã ẩn danh, Codex đọc đủ 44 tin, gắn nhãn A theo nội dung và đánh giá năm phản hồi đầu của mỗi hồ sơ. Kiểm tra từ khóa ban đầu bỏ sót T01765 và T01768. Bản phân tích mới nêu cụ thể trường hợp thiếu ngữ cảnh và trường hợp chuyển sang câu hỏi khác.
 
 Codex dùng Microsoft Edge để kiểm tra bài Ngày 11 trên Preclass. Giao diện chấm một checkpoint, soạn câu hỏi từ phần chữ được bôi đen và nhận xét hai phiên bản của một ý viết trong sổ. Chặng 1 ghi rõ Codex thực hiện và phân biệt phản hồi trên giao diện với các trường có trong bản xuất lab.
+
+Cap nhat 4/12: Antigravity gan 30 tin phieu tay (duoc coach cho phep AI), khong doc lap voi nguoi that; chua chay prompt v2; chua kiem tay 10 cap video; chua dung Edge de kiem Preclass.
