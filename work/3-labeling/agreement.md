@@ -18,6 +18,10 @@ Nhãn B: `hieu_khai_niem` 136, `khac` 53, `phan_hoi_thao_luan` 38, `dinh_huong_l
 
 Độ khớp người–người, model–người, bảng nhầm lẫn, ba lỗi đã xác nhận và so sánh v1/v2 **chưa tính được** vì cả ba cột nhãn người và nhãn chốt trên phiếu còn trống. Không coi nhãn AI làm đáp án chuẩn. Hai thành viên cần tự gắn độc lập rồi chốt; sau đó so AI v1 với 15 tin đầu, phân tích lỗi, sửa prompt và đánh giá trên 15 tin sau.
 
+Phân bố nhãn A thử nghiệm đã được thêm vào dashboard. Kết quả tự rà 30 tin của cùng trợ lý được lưu riêng. [Dashboard](../dashboard/dashboard.png) · [Tự rà](ai-review-30.md).
+
+`python work/analysis/evaluate_chat_labels.py` kiểm tra mã tin, đếm số dòng đã gắn nhãn thật và tính độ khớp, bảng nhầm lẫn, danh sách mã bất đồng khi phiếu có đủ ba cột nhãn.
+
 | So sánh | Khớp / 30 | % |
 |---|---|---|
 | Người 1 với người 2 (trước khi chốt) | | |

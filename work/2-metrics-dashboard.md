@@ -48,6 +48,8 @@
 
 [Phiếu kiểm tay](analysis/video-hand-check.md) đã lấy mẫu seed 20. **Chưa được hai thành viên kiểm; chưa có số khớp.** Đọc dòng gốc, cộng phần phát không trùng, ghi kết luận trước rồi mới chạy lệnh đối chiếu trên phiếu. Không dùng số máy làm kết quả kiểm tay.
 
+Phép kiểm tra bổ sung bằng thuật toán thứ hai khớp **10/10 cặp** với dashboard về độ phủ và kết luận ≥90%. Chi tiết và lệnh tái lập nằm ở cuối phiếu.
+
 ## Đối chiếu với AI
 
 Dưới đây là nguyên văn hai câu trả lời do trợ lý OpenCode tạo trong lần làm bài này, dùng kết quả tính **tại máy** trên cùng bản xuất, không gửi CSV nguyên văn tới một dịch vụ đối chiếu khác. Đây là đối chiếu về cách diễn đạt và mẫu số, **không phải lần kiểm toán độc lập**. Nếu nhóm cần so với một phiên AI độc lập theo yêu cầu của lab, chỉ thực hiện khi đã xác nhận chế độ không dùng dữ liệu để huấn luyện và giữ bí mật văn bản người học.
@@ -67,6 +69,8 @@ Dưới đây là nguyên văn hai câu trả lời do trợ lý OpenCode tạo 
 ## Dashboard
 
 [Ảnh PNG phần A/B/C](dashboard/dashboard.png) · [bảng nguồn tổng hợp](dashboard/aggregates.json). Phần C là phân nhóm hành vi sơ bộ, xem [Chặng 4](4-segments.md).
+
+Phần B có thêm phân bố nhãn A trên 300 tin lấy mẫu từ toàn bộ bản xuất sau lọc. Mẫu này khác kỳ 17–30/11 của thẻ gửi tin. Thẻ vẫn đo mọi người có gửi tin trong kỳ, bao gồm câu từ nút và tin ngắn. Giả thuyết về điểm khó theo vị trí vẫn cần mẫu số lượt xem ở mỗi vị trí. [Chi tiết nhãn AI](3-labeling/agreement.md).
 
 **Gate 2 chưa đóng:** chưa có kết quả kiểm tay, chưa đối chiếu với một phiên AI độc lập theo yêu cầu của lab, và chưa có outcome hiểu bài được xác minh. Không lấy proxy viết Sổ thay cho outcome.
 

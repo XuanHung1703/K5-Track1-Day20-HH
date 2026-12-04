@@ -26,3 +26,20 @@ PYTHONPATH=work/analysis python3 -c 'from pathlib import Path; from pprint impor
 ```
 
 So với kết quả máy và cập nhật Chặng 2: khớp ___/10. Không tính ô trống là không khớp.
+
+## Kiểm tra bằng thuật toán thứ hai
+
+Codex chạy `python work/analysis/audit_video_sample.py` trên cùng 10 cặp. Script đọc lại CSV gốc, dùng điểm bắt đầu và điểm kết thúc để cộng thời gian có ít nhất một đoạn phát, rồi so số giây và kết luận ≥90% với cách gộp đoạn trong dashboard. Hai cách khớp **10/10**. Cột kiểm tay của hai người vẫn chờ họ tự điền.
+
+| # theo phiếu | Giây phủ / độ dài | Độ phủ | Đạt ≥90% | Có `video_ended` |
+|---|---:|---:|---|---|
+| 1 | 276,8 / 276,8 | 100,00% | Có | Có |
+| 2 | 115,7 / 343,8 | 33,65% | Không | Không |
+| 3 | 232,4 / 232,4 | 100,00% | Có | Có |
+| 4 | 8,8 / 343,8 | 2,56% | Không | Không |
+| 5 | 343,8 / 343,8 | 100,00% | Có | Có |
+| 6 | 19,6 / 369,8 | 5,30% | Không | Không |
+| 7 | 195,1 / 195,1 | 100,00% | Có | Có |
+| 8 | 0 / 245,0 | 0,00% | Không | Không |
+| 9 | 206,3 / 206,3 | 100,00% | Có | Có |
+| 10 | 210,0 / 210,0 | 100,00% | Có | Có |

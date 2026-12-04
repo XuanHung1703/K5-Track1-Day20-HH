@@ -1,19 +1,27 @@
 """Render the aggregate-only dashboard and a separate blind-check worksheet."""
+from collections import Counter
 import json
 from pathlib import Path
 import os
 
 from PIL import Image, ImageDraw, ImageFont
 
+from chat_sample import read_csv
 from preclass import summarize
 from segments import calculate as calculate_segments
 
 ROOT = Path(__file__).resolve().parents[2]
 INK, MUTED, BLUE, TEAL, AMBER = '#17283d', '#42566d', '#2556a5', '#00796b', '#a3510b'
 
+CHAT_LABELS = {
+    'tu_hoi': 'Tự hỏi', 'bam_nut': 'Bấm nút', 'dap_ngan': 'Đáp ngắn',
+    'coc_loc': 'Cộc lốc', 'ngoai_bai': 'Ngoài bài',
+    'neu_y_rieng': 'Nêu ý riêng', 'hoi_sau': 'Hỏi sâu',
+}
+
 
 def render(summary: dict, output: Path):
-    im = Image.new('RGB', (1440, 1900), '#eef3f9')
+    im = Image.new('RGB', (1440, 2230), '#eef3f9')
     d = ImageDraw.Draw(im)
 
     def text(x, y, label, size=24, color=INK, bold=False):
@@ -110,21 +118,35 @@ def render(summary: dict, output: Path):
         text(x+6, y0+11, day[-2:], 15, MUTED)
     text(67, 1378, 'Ngày trong tháng 11 · Số theo ngày không cộng thành số người khác nhau cả kỳ.', 16, MUTED)
     text(48, 1441, 'Các thẻ đo hành vi quan sát được; không xác nhận người học hiểu bài hay AI tạo ra tác động.', 20, MUTED)
-    text(48, 1480, 'C  /  Nhóm hành vi trong kỳ', 29, bold=True)
-    card(48, 1524, 1344, 310)
-    text(68, 1543, 'Nhóm theo ngày hoạt động, tin không khớp mẫu nút và bài viết sổ', 21, bold=True)
-    text(68, 1577, 'Nhóm chủ động tiềm năng không đồng nghĩa học sâu; số là quan sát, không phải tác động.', 17, MUTED)
-    text(68, 1620, 'Nhóm', 20, bold=True)
-    text(460, 1620, 'Số người', 20, bold=True)
-    text(655, 1620, 'Có video ≥90%', 20, bold=True)
-    text(930, 1620, 'Có tin khác mẫu nút', 20, bold=True)
-    text(1210, 1620, 'Có viết sổ', 20, bold=True)
+    card(48, 1480, 1344, 334)
+    text(68, 1498, 'TRỢ GIẢNG AI · Phân bố nhãn A', 24, bold=True)
+    label_counts = summary['chat_labels']
+    total = sum(label_counts.values())
+    text(68, 1535, f'{total} tin lấy mẫu từ toàn bộ bản xuất sau lọc · Nhãn AI thử nghiệm', 17, MUTED)
+    for i, (key, label) in enumerate(CHAT_LABELS.items()):
+        y = 1571 + 29*i
+        n = label_counts.get(key, 0)
+        text(68, y, label, 17, MUTED)
+        if n:
+            d.rounded_rectangle((220, y+3, 220+900*n/max(label_counts.values()), y+19), 4, fill=TEAL)
+        value = f'{n}/{total} ({n/total:.1%})'.replace('.', ',') if total else '—'
+        text(1140, y, value, 17, INK)
+    text(68, 1781, 'Mẫu nhãn dùng kỳ khác với các thẻ A/B/C. Nhãn chưa được đối chiếu với người.', 16, MUTED)
+    text(48, 1840, 'C  /  Nhóm hành vi trong kỳ', 29, bold=True)
+    card(48, 1884, 1344, 310)
+    text(68, 1903, 'Nhóm theo ngày hoạt động, tin không khớp mẫu nút và bài viết sổ', 21, bold=True)
+    text(68, 1937, 'Nhóm chủ động tiềm năng không đồng nghĩa học sâu; số là quan sát, không phải tác động.', 17, MUTED)
+    text(68, 1980, 'Nhóm', 20, bold=True)
+    text(460, 1980, 'Số người', 20, bold=True)
+    text(655, 1980, 'Có video ≥90%', 20, bold=True)
+    text(930, 1980, 'Có tin khác mẫu nút', 20, bold=True)
+    text(1210, 1980, 'Có viết sổ', 20, bold=True)
     for i, (name, row) in enumerate(summary['segments'].items()):
-        y = 1665 + 45*i
+        y = 2025 + 45*i
         text(68, y, name, 20)
         for x, key in ((460, 'people'), (655, 'video_people'), (930, 'chat_people'), (1210, 'notebook_people')):
             text(x, y, str(row[key]), 20, BLUE, True)
-    text(68, 1811, 'Mẫu: 314 người có hoạt động sau lọc; người ở đúng một nhóm.', 17, MUTED)
+    text(68, 2171, 'Mẫu: 314 người có hoạt động sau lọc; người ở đúng một nhóm.', 17, MUTED)
     im.save(output)
 
 
@@ -132,6 +154,7 @@ def export_dashboard(summary: dict, target: Path):
     target.mkdir(parents=True, exist_ok=True)
     aggregate = {key: summary[key] for key in ('period', 'accounts', 'rhythm', 'metrics', 'forks', 'features')}
     aggregate['segments'] = calculate_segments()
+    aggregate['chat_labels'] = dict(Counter(row['nhan_A'] for row in read_csv(ROOT / 'work/3-labeling/labels.csv')))
     (target / 'aggregates.json').write_text(json.dumps(aggregate, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     render(aggregate, target / 'dashboard.png')
 

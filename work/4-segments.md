@@ -18,6 +18,22 @@ Số tin trả lời bạn học AI trong ba nhóm lần lượt là 13, 6 và 1
 
 Tái lập bằng `python work/analysis/segments.py`. [Dashboard A/B/C](dashboard/dashboard.png) chỉ chứa số tổng hợp.
 
+## Bốn hồ sơ từ log
+
+Chọn từ nhóm chủ động tiềm năng có tên nhóm lớp, sau khi loại nhóm kỹ thuật và hỗ trợ. Ưu tiên số lượt trả lời bạn học AI, rồi số tin khác mẫu nút và số ngày có hoạt động. P1–P4 là mã dùng trong báo cáo. Có thể tái lập bằng `python work/analysis/segments.py --profiles`.
+
+| Hồ sơ | Ngày hoạt động | Cặp video đạt ≥90% | Ý viết trong sổ | Tin gửi / trả lời bạn học AI | Tin khớp mẫu nút | Nhãn A đã có trong mẫu ngẫu nhiên |
+|---|---:|---:|---:|---:|---:|---|
+| P1 | 5 | 2 | 0 | 13 / 8 | 0 | 2/13 · T01890 `dap_ngan`, T01903 `tu_hoi` |
+| P2 | 6 | 5 | 0 | 8 / 3 | 0 | 0/8 |
+| P3 | 6 | 24 | 3 | 14 / 1 | 0 | 2/14 · T01749 `neu_y_rieng`, T01756 `tu_hoi` |
+| P4 | 3 | 2 | 0 | 9 / 1 | 2 | 0/9 |
+
+- **Hai kiểu sử dụng AI và sổ.** P1 trả lời bạn học AI 8 lần và không có ý viết trong sổ. P3 trả lời 1 lần và có 3 ý viết. Cả hai đều có ví dụ về câu tự hỏi trong mẫu, lần lượt T01903 và T01756. Mức độ sử dụng sổ và bàn luận không nhất thiết đi cùng nhau trong bốn hồ sơ này.
+- **Một người có thể gửi các tin có độ sâu khác nhau.** Mẫu nhỏ bắt được cả đáp ngắn của P1 (T01890) và nêu lập luận của P3 (T01749). Cả hai người cũng có tin tự hỏi. Các nhãn do AI gắn vẫn cần được rà trước khi dùng để đánh giá độ sâu của từng người.
+
+Hai người dùng còn lại không có tin trong mẫu nhãn. Tính chung, chỉ **4/44 tin** của bốn hồ sơ đã có nhãn A thử nghiệm. Chưa đủ dữ liệu đã đọc để kết luận về độ sâu, mục đích hỏi, hoặc chất lượng các câu trả lời.
+
 ### Trả lời sếp — dự thảo từ số liệu
 
 **Chưa đủ chứng cứ** để khẳng định Preclass giúp hiểu bài hay AI tạo ra cải thiện, vì log chưa có phép đo hiểu bài trước–sau độc lập; nên tiếp tục thử nghiệm AI có kiểm chứng thay vì kết luận hiệu quả.
@@ -32,4 +48,4 @@ Tái lập bằng `python work/analysis/segments.py`. [Dashboard A/B/C](dashboar
 
 **Tracking còn thiếu:** ghi thời điểm buổi lớp và kết quả bài kiểm tra hiểu bài độc lập trước–sau để biết người học có hiểu trước buổi học hay không.
 
-**Chưa hoàn thành Gate 4:** chưa đọc và gắn nhãn toàn bộ hội thoại của 4 pro user, chưa chấm 5 câu trả lời AI cho mỗi người, chưa xác nhận 2 insight có mã tin từ nhiều người và chưa được hai thành viên rà soát. Bảng trên không thay thế các bước này.
+**Chưa hoàn thành Gate 4.** Còn thiếu nhãn trên toàn bộ hội thoại của bốn hồ sơ và chấm năm câu trả lời AI cho mỗi người. Hai nhận xét hiện dựa trên số liệu hành vi và phần tin đã có nhãn thử.

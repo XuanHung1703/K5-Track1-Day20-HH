@@ -695,5 +695,14 @@
       "notebook_people": 7,
       "notebook_entries": 22
     }
+  },
+  "chat_labels": {
+    "ngoai_bai": 26,
+    "tu_hoi": 127,
+    "hoi_sau": 6,
+    "bam_nut": 66,
+    "coc_loc": 27,
+    "dap_ngan": 30,
+    "neu_y_rieng": 18
   }
 }

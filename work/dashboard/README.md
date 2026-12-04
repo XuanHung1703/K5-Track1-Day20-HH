@@ -1,6 +1,6 @@
 # Dashboard Preclass · Chặng 2
 
-- [dashboard.png](dashboard.png): phần A (tổng quan), B (ba tính năng) và C (nhóm hành vi sơ bộ).
+- [dashboard.png](dashboard.png): tổng quan, ba tính năng, phân bố nhãn AI thử nghiệm và nhóm hành vi.
 - [aggregates.json](aggregates.json): bảng tổng hợp dùng để tái lập ảnh, không chứa mã tin, mã học viên hoặc văn bản người học.
 - [Luật, mẫu số và phân tích](../2-metrics-dashboard.md).
 

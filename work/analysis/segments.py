@@ -5,12 +5,13 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from chat_sample import read_csv
 from preclass import START, END, EXCLUDED, activity_days, button_proxy, coverage, day
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def calculate():
+def calculate(include_profiles=False):
     raw = {}
     for path in sorted((ROOT / 'data').glob('0*.csv')):
         with path.open(encoding='utf-8-sig', newline='') as f:
@@ -49,9 +50,34 @@ def calculate():
                         'reply_messages': sum(reply[u] for u in users),
                         'notebook_people': sum(writes[u] > 0 for u in users),
                         'notebook_entries': sum(writes[u] for u in users)}
-    return result
+    if not include_profiles:
+        return result
+
+    # Select regular learners with the most replies, then non-button messages.
+    candidates = [u for u in members['Chủ động tiềm năng'] if groups[u] != '(không ghi)']
+    selected = sorted(candidates, key=lambda u: (-reply[u], -other_chat[u], -len(active[u]), u))[:4]
+    labels = {row['ma_tin']: row['nhan_A'] for row in read_csv(ROOT / 'work/3-labeling/labels.csv')}
+    profiles = []
+    for index, u in enumerate(selected, 1):
+        messages = [row for row in data['05'] if row['ma_hv'] == u]
+        labeled = [(row['ma_tin'], labels[row['ma_tin']]) for row in messages if row['ma_tin'] in labels]
+        profiles.append({
+            'profile': f'P{index}',
+            'days': len(active[u]),
+            'complete_pairs': completed[u],
+            'writes': writes[u],
+            'chat': len(messages),
+            'button_like': len(messages) - other_chat[u],
+            'replies': reply[u],
+            'labeled_sample': labeled,
+        })
+    return profiles
 
 
 if __name__ == '__main__':
-    results = calculate()
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--profiles', action='store_true', help='show four profiles and AI-sampled labels')
+    results = calculate(include_profiles=parser.parse_args().profiles)
     print(json.dumps(results, ensure_ascii=True, indent=2))
