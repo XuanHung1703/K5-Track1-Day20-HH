@@ -1,10 +1,10 @@
 # Dashboard Preclass · Chặng 2
 
-- [dashboard.png](dashboard.png): phần A (tổng quan) và B (ba tính năng); phần C thuộc Chặng 4.
+- [dashboard.png](dashboard.png): phần A (tổng quan), B (ba tính năng) và C (nhóm hành vi sơ bộ).
 - [aggregates.json](aggregates.json): bảng tổng hợp dùng để tái lập ảnh, không chứa mã tin, mã học viên hoặc văn bản người học.
 - [Luật, mẫu số và phân tích](../2-metrics-dashboard.md).
 
-Tạo lại từ thư mục gốc với Python 3, Pillow và font DejaVu Sans:
+Tạo lại từ thư mục gốc với Python 3, Pillow và font DejaVu Sans hoặc Arial trên Windows:
 
 ```bash
 python3 work/analysis/render_dashboard.py

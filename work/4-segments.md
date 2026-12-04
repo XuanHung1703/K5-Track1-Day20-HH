@@ -1,47 +1,35 @@
 # Chặng 4 · Phân nhóm, pro user, trả lời sếp
 
-## Định nghĩa nhóm
+## Phân tích sơ bộ có thể tái lập
 
-| Nhóm | Định nghĩa (tính được) | Số người | % trên người hoạt động |
-|---|---|---|---|
-| | | | |
+Kỳ 17–30/11/2026, dùng cùng 314 người hoạt động và cùng luật lọc Chặng 2. Mỗi người thuộc đúng một nhóm theo thứ tự sau:
 
-Đã kiểm nhóm pro user không lẫn tài khoản test, UAT, nội bộ: cách kiểm và kết quả.
+1. **Chủ động tiềm năng:** ít nhất 3 ngày hoạt động và có ít nhất 3 tin không khớp hai mẫu nút hoặc có ít nhất một ý viết trong sổ.
+2. **Quay lại:** không thuộc nhóm trên và có ít nhất 2 ngày hoạt động.
+3. **Một ngày:** các người hoạt động còn lại, chỉ có dấu vết trong một ngày.
 
-## So sánh ba tính năng giữa các nhóm
+| Nhóm | Người (% trong 314) | Người có ≥1 video đạt 90% / tổng video đạt 90% | Người có tin không khớp mẫu nút / số tin | Người viết sổ / số ý |
+|---|---:|---:|---:|---:|
+| Chủ động tiềm năng | 31 (9,9%) | 24 / 244 | 27 / 196 | 12 / 50 |
+| Quay lại | 164 (52,2%) | 63 / 534 | 30 / 102 | 6 / 21 |
+| Một ngày | 119 (37,9%) | 13 / 38 | 26 / 102 | 7 / 22 |
 
-| Nhóm | Video (số video xem hết…) | Trợ giảng AI (tin tự viết, trả lời bạn học AI…) | Sổ hiểu bài |
-|---|---|---|---|
-| | | | |
+Số tin trả lời bạn học AI trong ba nhóm lần lượt là 13, 6 và 1. Luật nhận diện tin theo hai mẫu là proxy: tin không khớp không chắc tự gõ, và có thể vẫn là tin ngắn hay ngoài bài. Các trục số ngày, tin và sổ đã dùng để định nghĩa nhóm nên không được trình bày sự khác biệt trên các trục ấy như một phát hiện độc lập. 24/31, 63/164 và 13/119 người của từng nhóm có ít nhất một cặp người–video đạt 90%; đây là mô tả tương quan, không chứng minh nhóm hay AI gây ra kết quả. Cặp không có độ dài video không được xác nhận đạt ngưỡng. Tập pro tiềm năng đã loại `dev` và `labcoach-k3`; chưa có cờ UAT riêng nên chưa thể loại hết tài khoản thử nghiệm.
 
-## Chân dung 4 pro user (mỗi người đọc 2)
+Tái lập bằng `python work/analysis/segments.py`. [Dashboard A/B/C](dashboard/dashboard.png) chỉ chứa số tổng hợp.
 
-| Mã | Học lúc nào, bao lâu một lần | Hỏi gì, ở đâu | Nhãn A của các tin (bao nhiêu tin mỗi mức) | Sâu thật hay chỉ nhắn nhiều | Dùng AI để hiểu hay để lấy đáp án | Chấm 5 câu trả lời của AI | Người đọc |
-|---|---|---|---|---|---|---|---|
-| | | | | | | | |
+### Trả lời sếp — dự thảo từ số liệu
 
-## So với số đông
+**Chưa đủ chứng cứ** để khẳng định Preclass giúp hiểu bài hay AI tạo ra cải thiện, vì log chưa có phép đo hiểu bài trước–sau độc lập; nên tiếp tục thử nghiệm AI có kiểm chứng thay vì kết luận hiệu quả.
 
-## Insight (mỗi insight có ít nhất 2 mã tin từ 2 người khác nhau)
-1.
-2.
+| Con số | Định nghĩa và mẫu số |
+|---|---|
+| 816/1.967 = 41,5% | Cặp người–video trong kỳ đạt ít nhất 90% độ phủ đoạn phát trên tổng cặp có độ dài; phát không đồng nghĩa hiểu. |
+| 102/314 = 32,5% | Người gửi ít nhất một tin AI trên người hoạt động; gồm cả tin bấm nút. |
+| 25/314 = 8,0% | Người có ít nhất một ý viết sổ trên người hoạt động từ ngày ra mắt sổ. |
 
-**Đề xuất cho sản phẩm:**
+**Đề xuất:** thử một câu kiểm tra chuyển giao ngắn trước và sau lượt học hoặc hỏi AI, so sánh theo nhóm phù hợp; theo dõi việc sử dụng và độ đúng, không suy nguyên nhân chỉ từ tương quan.
 
-**Sự kiện còn thiếu:**
+**Tracking còn thiếu:** ghi thời điểm buổi lớp và kết quả bài kiểm tra hiểu bài độc lập trước–sau để biết người học có hiểu trước buổi học hay không.
 
-## Trả lời sếp (Bước 3)
-
-**Câu hỏi:** Sản phẩm có đang giúp người học hiểu bài trước buổi lớp không, và tính năng AI có đáng đầu tư tiếp không?
-
-**Kết luận** (Có / Không / Chưa đủ chứng cứ):
-
-| Con số chứng minh | Định nghĩa | Mẫu số |
-|---|---|---|
-| | | |
-| | | |
-| | | |
-
-**Một đề xuất cho đội sản phẩm:**
-
-**Một điều tracking còn thiếu:**
+**Chưa hoàn thành Gate 4:** chưa đọc và gắn nhãn toàn bộ hội thoại của 4 pro user, chưa chấm 5 câu trả lời AI cho mỗi người, chưa xác nhận 2 insight có mã tin từ nhiều người và chưa được hai thành viên rà soát. Bảng trên không thay thế các bước này.

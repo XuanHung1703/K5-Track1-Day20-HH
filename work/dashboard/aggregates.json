@@ -663,5 +663,37 @@
         209
       ]
     ]
+  },
+  "segments": {
+    "Chủ động tiềm năng": {
+      "people": 31,
+      "video_people": 24,
+      "completed_videos": 244,
+      "chat_people": 27,
+      "chat_nonbutton": 196,
+      "reply_messages": 13,
+      "notebook_people": 12,
+      "notebook_entries": 50
+    },
+    "Quay lại": {
+      "people": 164,
+      "video_people": 63,
+      "completed_videos": 534,
+      "chat_people": 30,
+      "chat_nonbutton": 102,
+      "reply_messages": 6,
+      "notebook_people": 6,
+      "notebook_entries": 21
+    },
+    "Một ngày": {
+      "people": 119,
+      "video_people": 13,
+      "completed_videos": 38,
+      "chat_people": 26,
+      "chat_nonbutton": 102,
+      "reply_messages": 1,
+      "notebook_people": 7,
+      "notebook_entries": 22
+    }
   }
 }

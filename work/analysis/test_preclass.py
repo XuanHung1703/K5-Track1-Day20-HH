@@ -3,6 +3,7 @@ from pathlib import Path
 import unittest
 
 from preclass import activity_days, coverage, eligible_for_next_week, summarize
+from segments import calculate
 from render_dashboard import export_dashboard, export_manual_sample
 import json
 from tempfile import TemporaryDirectory
@@ -23,7 +24,7 @@ class DashboardTest(unittest.TestCase):
             export_dashboard(summary, target)
             buf = (target / 'dashboard.png').read_bytes()
             self.assertTrue(buf.startswith(b'\x89PNG\r\n\x1a\n'))
-            aggregate = (target / 'aggregates.json').read_text()
+            aggregate = (target / 'aggregates.json').read_text(encoding='utf-8')
             self.assertNotIn(summary['manual_review'][0]['learner'], aggregate)
             self.assertNotIn('manual_review', aggregate)
             self.assertEqual(json.loads(aggregate)['metrics']['video'], [816, 1967])
@@ -32,6 +33,12 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 class MetricsTest(unittest.TestCase):
+    def test_segments_cover_all_active_people(self):
+        segments = calculate()
+        self.assertEqual(sum(row['people'] for row in segments.values()), 314)
+        self.assertEqual(sum(row['completed_videos'] for row in segments.values()), 816)
+        self.assertEqual(sum(row['notebook_people'] for row in segments.values()), 25)
+
     def test_coverage_merges_overlap_and_clips(self):
         self.assertEqual(coverage([(0, 50), (20, 70), (95, 110)], 100), .75)
 

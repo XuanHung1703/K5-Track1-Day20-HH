@@ -1,21 +1,27 @@
 """Render the aggregate-only dashboard and a separate blind-check worksheet."""
 import json
 from pathlib import Path
+import os
 
 from PIL import Image, ImageDraw, ImageFont
 
 from preclass import summarize
+from segments import calculate as calculate_segments
 
 ROOT = Path(__file__).resolve().parents[2]
 INK, MUTED, BLUE, TEAL, AMBER = '#17283d', '#42566d', '#2556a5', '#00796b', '#a3510b'
 
 
 def render(summary: dict, output: Path):
-    im = Image.new('RGB', (1440, 1516), '#eef3f9')
+    im = Image.new('RGB', (1440, 1900), '#eef3f9')
     d = ImageDraw.Draw(im)
 
     def text(x, y, label, size=24, color=INK, bold=False):
-        font = ImageFont.truetype('DejaVuSans-Bold.ttf' if bold else 'DejaVuSans.ttf', size)
+        font_name = 'DejaVuSans-Bold.ttf' if bold else 'DejaVuSans.ttf'
+        try:
+            font = ImageFont.truetype(font_name, size)
+        except OSError:
+            font = ImageFont.truetype(str(Path(os.environ.get('WINDIR', 'C:/Windows')) / 'Fonts' / ('arialbd.ttf' if bold else 'arial.ttf')), size)
         d.text((x, y), label, fill=color, font=font)
 
     def card(x, y, w, h):
@@ -104,13 +110,28 @@ def render(summary: dict, output: Path):
         text(x+6, y0+11, day[-2:], 15, MUTED)
     text(67, 1378, 'Ngày trong tháng 11 · Số theo ngày không cộng thành số người khác nhau cả kỳ.', 16, MUTED)
     text(48, 1441, 'Các thẻ đo hành vi quan sát được; không xác nhận người học hiểu bài hay AI tạo ra tác động.', 20, MUTED)
-    text(48, 1475, 'Phần C thuộc Chặng 4, ngoài phạm vi bản này.', 17, MUTED)
+    text(48, 1480, 'C  /  Nhóm hành vi trong kỳ', 29, bold=True)
+    card(48, 1524, 1344, 310)
+    text(68, 1543, 'Nhóm theo ngày hoạt động, tin không khớp mẫu nút và bài viết sổ', 21, bold=True)
+    text(68, 1577, 'Nhóm chủ động tiềm năng không đồng nghĩa học sâu; số là quan sát, không phải tác động.', 17, MUTED)
+    text(68, 1620, 'Nhóm', 20, bold=True)
+    text(460, 1620, 'Số người', 20, bold=True)
+    text(655, 1620, 'Có video ≥90%', 20, bold=True)
+    text(930, 1620, 'Có tin khác mẫu nút', 20, bold=True)
+    text(1210, 1620, 'Có viết sổ', 20, bold=True)
+    for i, (name, row) in enumerate(summary['segments'].items()):
+        y = 1665 + 45*i
+        text(68, y, name, 20)
+        for x, key in ((460, 'people'), (655, 'video_people'), (930, 'chat_people'), (1210, 'notebook_people')):
+            text(x, y, str(row[key]), 20, BLUE, True)
+    text(68, 1811, 'Mẫu: 314 người có hoạt động sau lọc; người ở đúng một nhóm.', 17, MUTED)
     im.save(output)
 
 
 def export_dashboard(summary: dict, target: Path):
     target.mkdir(parents=True, exist_ok=True)
     aggregate = {key: summary[key] for key in ('period', 'accounts', 'rhythm', 'metrics', 'forks', 'features')}
+    aggregate['segments'] = calculate_segments()
     (target / 'aggregates.json').write_text(json.dumps(aggregate, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     render(aggregate, target / 'dashboard.png')
 

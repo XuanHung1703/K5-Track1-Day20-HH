@@ -66,7 +66,7 @@ Dưới đây là nguyên văn hai câu trả lời do trợ lý OpenCode tạo 
 
 ## Dashboard
 
-[Ảnh PNG phần A/B](dashboard/dashboard.png) · [bảng nguồn tổng hợp](dashboard/aggregates.json). Phần C để Chặng 4.
+[Ảnh PNG phần A/B/C](dashboard/dashboard.png) · [bảng nguồn tổng hợp](dashboard/aggregates.json). Phần C là phân nhóm hành vi sơ bộ, xem [Chặng 4](4-segments.md).
 
 **Gate 2 chưa đóng:** chưa có kết quả kiểm tay, chưa đối chiếu với một phiên AI độc lập theo yêu cầu của lab, và chưa có outcome hiểu bài được xác minh. Không lấy proxy viết Sổ thay cho outcome.
 
