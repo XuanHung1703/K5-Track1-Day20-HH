@@ -1,9 +1,9 @@
 # Nhóm
 
-| | Họ tên | GitHub |
-|---|---|---|
-| Người 1 | Nguyễn Xuân Hùng | XuanHung1703 |
-| Người 2 | Bùi Quang Hiếu | hieuwwww |
+| | Họ tên | Mã học viên | GitHub |
+|---|---|---|---|
+| Người 1 | Nguyễn Xuân Hùng | 2A202603599 | XuanHung1703 |
+| Người 2 | Bùi Quang Hiếu | 2A202603639 | hieuwwww |
 
 ## Phân công dự kiến
 
