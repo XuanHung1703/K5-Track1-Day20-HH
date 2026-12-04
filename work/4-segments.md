@@ -124,4 +124,4 @@ Trong 20 phản hồi có **12 đạt, 6 một phần, 1 chưa đạt và 1 khô
 
 **Tracking còn thiếu:** ghi thời điểm buổi lớp và kết quả bài kiểm tra hiểu bài độc lập trước–sau để biết người học có hiểu trước buổi học hay không.
 
-Phần phân tích Chặng 4 đã có 44 nhãn theo nội dung, 20 lượt chấm phản hồi và ví dụ theo mã tin. Đề còn yêu cầu mỗi thành viên tự đọc hai hồ sơ.
+Phần phân tích Chặng 4 đã có 44 nhãn theo nội dung, 20 lượt chấm phản hồi và ví dụ theo mã tin. Hùng xác nhận đã đọc bốn hồ sơ và cho biết Hiếu cũng đã đọc các hồ sơ.

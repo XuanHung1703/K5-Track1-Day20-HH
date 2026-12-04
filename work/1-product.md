@@ -45,7 +45,6 @@ Codex dùng tài khoản Hùng để thử bài **Một ticket, ba chân**. Vide
 Ví dụ hoàn tiền của Snoop làm rõ chỗ dễ nhầm giữa quy tắc tự động và bước người duyệt. Yêu cầu vượt giới hạn bị chặn ngay, còn yêu cầu trong giới hạn vẫn có thể phải chờ người duyệt. Snoop cũng đưa ba mốc để xem lại phần giải thích. Khi bôi đen một đoạn slide rồi bấm **Hỏi tutor**, ô chat tự điền câu xin giải thích đoạn đó. Một câu hỏi đầy đủ trong log vì thế vẫn có thể bắt đầu từ nút gợi ý. Trong luồng chat với Naveen, Codex giải thích vì sao địa chỉ ghi trong ticket không nên quyết định người nhận của hệ thống.
 
 Trong Sổ hiểu bài, nhận xét đầu tiên là **Cần củng cố**. Bản viết đã phân biệt được lỗi của chatbot và agent, nhưng còn thiếu ví dụ về hậu quả khó hoàn tác. Codex bổ sung ví dụ này và giải thích việc cấp thêm quyền có thể làm thiệt hại lan rộng. Khi gửi lại, Snoop báo **Hiểu tốt**. Điểm hữu ích của lượt thử là Snoop chỉ rõ chỗ cần sửa, để người dùng biết nên bổ sung gì. Mức nhận xét này vẫn cần một phép chấm độc lập nếu dùng để đo mức hiểu bài của học viên.
-![Ảnh hỏi đáp Snoop đã lưu trong repo](img/snoop-hieu.png)
 ### Nhận xét từ lượt kiểm tra trên app
 
 Sau khi trực tiếp sử dụng Preclass, tôi nhận thấy Snoop là một tính năng hữu ích trong quá trình tự học, đặc biệt khi cần làm rõ những nội dung chưa hiểu trong bài giảng. Thay vì chỉ cung cấp một câu trả lời ngắn, Snoop có thể đưa ra ví dụ cụ thể và giải thích các tình huống liên quan, giúp tôi hiểu rõ hơn sự khác biệt giữa việc một yêu cầu đáp ứng điều kiện xử lý và việc agent thực sự có quyền thực hiện yêu cầu đó.
@@ -64,6 +63,8 @@ Nhìn chung, trải nghiệm sử dụng cho thấy Preclass không chỉ hỗ t
 | Hiếu | Repo có ảnh đặt tên theo Hiếu. | Chưa xác định được ảnh và nhận xét riêng gắn với lượt tự làm của Hiếu. |
 
 Hai tệp `snoop-hung.jpg` và `snoop-hieu.png` hiển thị cùng một màn hình hỏi đáp. Chúng không chứng minh được hai lượt trải nghiệm khác nhau. Ảnh minh họa câu hỏi về cách mô hình dự đoán từ tiếp theo, khác câu hỏi hoàn tiền ở phần mô tả lượt dùng app.
+
+![Ảnh hỏi đáp Snoop, tệp thứ hai](img/snoop-hieu.png)
 
 Theo [hướng dẫn Chặng 1](../docs/1-understand-product.md#dùng-thử), mỗi bạn xem ít nhất 3 phút, làm câu hỏi giữa video nếu có, hỏi Snoop, trả lời một bạn học AI, thử bôi đen và bấm **Hỏi tutor** nếu bài có slide, rồi viết một ý trong Sổ và nhờ Snoop nhận xét. Khi ghi nhận xét, chỉ cần nêu chỗ cụ thể mà câu trả lời giúp hiểu rõ hơn hoặc vẫn chưa giải đáp được.
 

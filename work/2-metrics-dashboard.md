@@ -46,7 +46,7 @@
 
 ## Kiểm tay 10 cặp người × video
 
-[Phiếu kiểm tay](analysis/video-hand-check.md) đã lấy mẫu seed 20. **Chưa được hai thành viên kiểm; chưa có số khớp.** Đọc dòng gốc, cộng phần phát không trùng, ghi kết luận trước rồi mới chạy lệnh đối chiếu trên phiếu. Không dùng số máy làm kết quả kiểm tay.
+[Phiếu kiểm tay](analysis/video-hand-check.md) đã lấy mẫu seed 20. Hùng cho biết đã kiểm tay. Phiếu hiện ghi 232 giây cho cặp đầu, còn phép tính từ log cho 276,8 / 276,8 giây; các kết luận khác chưa được ghi trong phiếu nên chưa tính được số khớp kiểm tay.
 
 Phép kiểm tra bổ sung bằng thuật toán thứ hai khớp **10/10 cặp** với dashboard về độ phủ và kết luận ≥90%. Chi tiết và lệnh tái lập nằm ở cuối phiếu.
 
@@ -74,7 +74,7 @@ Dưới đây là nguyên văn hai câu trả lời do trợ lý OpenCode tạo 
 
 Phần B có thêm phân bố nhãn A trên 300 tin lấy mẫu từ toàn bộ bản xuất sau lọc. Mẫu này khác kỳ 17–30/11 của thẻ gửi tin. Thẻ vẫn đo mọi người có gửi tin trong kỳ, bao gồm câu từ nút và tin ngắn. Giả thuyết về điểm khó theo vị trí vẫn cần mẫu số lượt xem ở mỗi vị trí. [Chi tiết nhãn AI](3-labeling/agreement.md).
 
-**Gate 2 chưa đóng:** chưa có kết quả kiểm tay, chưa đối chiếu với một phiên AI độc lập theo yêu cầu của lab, và chưa có outcome hiểu bài được xác minh. Không lấy proxy viết Sổ thay cho outcome.
+**Gate 2 chưa đóng:** kết quả kiểm tay chưa được ghi đủ để đối chiếu, chưa có lượt đối chiếu AI độc lập theo yêu cầu của lab, và chưa có outcome hiểu bài được xác minh. Không lấy proxy viết Sổ thay cho outcome.
 
 | Thẻ A | Kết quả | Mẫu số và cách đọc | So với |
 |---|---:|---|---|
