@@ -16,7 +16,7 @@ Codex gắn nhãn [300 tin mẫu](labels.csv) và [30 tin phiếu](model-hand-v1
 
 Nhãn B: `hieu_khai_niem` 136, `khac` 53, `phan_hoi_thao_luan` 38, `dinh_huong_lop` 28, `lam_bai` 26, `vi_du_ung_dung` 14, `tai_khoan_ky_thuat` 5. `khac` là 17,7%, chưa đạt mục tiêu bộ B. Lượt mẫu ban đầu thiếu tin trước; chỉ 11 trường hợp nghi hỏi tiếp được bổ sung ngữ cảnh, trong đó sửa 6 nhãn. Phân bố này là **thử nghiệm chưa được xác thực**, có thể bỏ sót tin hỏi sâu và sai nhãn khác.
 
-Độ khớp người–người, model–người, ba lỗi đã xác nhận và so sánh v1/v2 **chưa tính được** vì các nhãn trong ba cột hiện do AI tạo. Không coi nhãn AI làm đáp án chuẩn. Hai thành viên cần tự gắn độc lập rồi chốt; sau đó so AI v1 với 15 tin đầu, phân tích lỗi, sửa prompt và đánh giá trên 15 tin sau. Bảng nhầm lẫn của hai lượt AI được mô tả ở phần cập nhật bên dưới.
+Độ khớp người–người, model–người và ba lỗi đã xác nhận **chưa tính được** vì các nhãn trong ba cột hiện do AI tạo. Bảng nhầm lẫn và phép so sánh v1/v2 thăm dò với nhãn AI được trình bày bên dưới; chúng không đo độ chính xác với nhãn người độc lập.
 
 Phân bố nhãn A thử nghiệm đã được thêm vào dashboard. Kết quả tự rà 30 tin của cùng trợ lý được lưu riêng. [Dashboard](../dashboard/dashboard.png) · [Tự rà](ai-review-30.md).
 

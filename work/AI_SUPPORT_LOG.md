@@ -20,3 +20,5 @@ Codex dùng Microsoft Edge để kiểm tra bài Ngày 11 trên Preclass. Giao d
 Cập nhật 4/12: Antigravity gắn nhãn 30 tin, theo ghi nhận trong bài là được coach cho phép dùng AI. Đây không phải hai lượt gắn nhãn độc lập của hai thành viên. Tại thời điểm này chưa chạy prompt v2 và chưa có lượt kiểm tay 10 cặp video. Lượt kiểm tra Preclass trên Edge được ghi ở trên.
 
 Cập nhật tiếp theo: Codex bổ sung prompt v2 và rà 15 tin cuối. Lượt rà diễn ra sau khi đã thấy nhãn cũ, vì vậy kết quả chỉ là so sánh thăm dò với nhãn AI, không phải đánh giá mù hay nhãn người.
+
+Codex kiểm tra lại hai ảnh minh họa và phát hiện chúng hiển thị cùng một màn hình; liên kết ảnh bị sai phần mở rộng đã được sửa. Codex rà cách diễn giải mẫu số của hai chỉ số video và AI dựa trên các số đã có, và chạy 13 phép thử mã thành công. Lượt rà mẫu số không phải kiểm toán độc lập từ dữ liệu gốc.

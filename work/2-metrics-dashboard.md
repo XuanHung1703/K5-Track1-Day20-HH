@@ -66,6 +66,8 @@ Dưới đây là nguyên văn hai câu trả lời do trợ lý OpenCode tạo 
 
 **Đối chiếu:** dashboard dùng 32,5% vì đo người **gửi tin**. Có 182/582 tin khớp hai mẫu nút; 26,4% là cách kiểm độ nhạy cho tự hỏi, không dùng thay nhãn tay vì câu giống mẫu có thể được tự gõ/gõ lại và câu khác mẫu không chứng minh mức chủ động.
 
+**Lượt rà AI bổ sung:** Dựa trên các số đã có trong báo cáo, câu hỏi về người và câu hỏi về cặp người–video có mẫu số khác nhau. Vì vậy, 100/311 = 32,2% trả lời tỷ lệ người có ít nhất một video đạt ngưỡng, còn 816/1.967 = 41,5% mô tả các cặp người–video đạt ngưỡng. Với trợ giảng AI, 102/314 = 32,5% đếm người đã gửi ít nhất một tin, kể cả tin theo mẫu nút. Các tỷ lệ này cùng kỳ và bộ lọc theo định nghĩa đã ghi. Lượt rà này do Codex thực hiện sau khi thấy số trong báo cáo, nên không phải tính toán độc lập từ dữ liệu gốc.
+
 ## Dashboard
 
 [Ảnh PNG phần A/B/C](dashboard/dashboard.png) · [bảng nguồn tổng hợp](dashboard/aggregates.json). Phần C là phân nhóm hành vi sơ bộ, xem [Chặng 4](4-segments.md).
