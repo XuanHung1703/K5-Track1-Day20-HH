@@ -6,7 +6,21 @@ Hùng xác nhận đã đọc cả 30 tin và đồng ý với toàn bộ nhãn 
 
 Sau cập nhật này, model v1 trùng nhãn chốt **30/30**. Hai cột nhãn ban đầu vẫn khớp nhau **28/30**. Model v2 trên 15 tin cuối trùng nhãn chốt **13/15**. Các con số chịu ảnh hưởng của việc các nhãn được AI điền trước và v2 đã thấy nhãn cũ. Hai phép so sánh bên dưới phản ánh mốc tham chiếu AI ban đầu, trước quyết định mới của Hùng.
 
-## Kết quả AI chạy thử — chưa có ground truth
+### Bảng đối chiếu v1 với nhãn chốt hiện tại
+
+Hàng là nhãn chốt hiện tại, cột là nhãn v1. Số khớp không phải ước lượng độ chính xác độc lập vì các nhãn được AI điền trước khi hai thành viên rà.
+
+| | coc_loc | ngoai_bai | bam_nut | dap_ngan | tu_hoi | hoi_sau | neu_y_rieng |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| coc_loc | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ngoai_bai | 0 | 3 | 0 | 0 | 0 | 0 | 0 |
+| bam_nut | 0 | 0 | 5 | 0 | 0 | 0 | 0 |
+| dap_ngan | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
+| tu_hoi | 0 | 0 | 0 | 0 | 13 | 0 | 0 |
+| hoi_sau | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
+| neu_y_rieng | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+
+## Kết quả AI chạy thử và tham chiếu ban đầu
 
 Codex gắn nhãn [300 tin mẫu](labels.csv) và [30 tin phiếu](model-hand-v1.csv). Chọn mẫu seed 20, sau lọc `dev` và `labcoach-k3`. Kiểm tra có **300 mã duy nhất**, đúng mẫu đã chọn; các tin khớp hai mẫu nút có nhãn A `bam_nut`. Có 6 tin trùng giữa hai tập, cả 6 trùng nhãn A và B giữa hai lượt gắn của cùng trợ lý. Đây là kiểm tra tính nhất quán trên 6 tin, **không phải độ chính xác, không độc lập và không thay thế nhãn người**.
 
@@ -36,7 +50,7 @@ Phân bố nhãn A thử nghiệm đã được thêm vào dashboard. Kết qu�
 
 Trên cùng 15 tin cuối, v1 khớp nhãn tham chiếu AI 13/15 (86,7%). Lượt v2 được thực hiện sau khi Codex đã nhìn thấy các nhãn trước, nên hai tỷ lệ chỉ mô tả lượt rà thăm dò, không phải đánh giá mù hay độ chính xác so với người. T00350 được v2 gắn `coc_loc` vì ngữ cảnh có sẵn không xác định rõ chủ đề học, còn lượt AI tham chiếu gắn `hoi_sau`. Cần thêm ngữ cảnh và nhãn độc lập để phân xử. Xem [prompt và giới hạn](prompt.md).
 
-## Bảng nhầm lẫn thử nghiệm (prompt v1)
+## Bảng nhầm lẫn theo tham chiếu AI ban đầu (prompt v1)
 
 Hàng là nhãn tham chiếu do AI tạo, cột là nhãn model v1. Đây chưa phải bảng so với nhãn chốt của hai thành viên.
 
@@ -50,14 +64,14 @@ Hàng là nhãn tham chiếu do AI tạo, cột là nhãn model v1. Đây chưa 
 | hoi_sau | 0 | 0 | 0 | 0 | 1 | 3 | 0 |
 | neu_y_rieng | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 
-## Các tin bất đồng
+## Các tin bất đồng với tham chiếu AI ban đầu
 
 Hai trường hợp bất đồng giữa các lượt AI được nêu ở phần cập nhật bên dưới. Chưa xác nhận được ba lỗi bằng nhãn chốt của hai thành viên.
 
 ## Phân bố nhãn trên toàn bộ (hoặc mẫu)
 
 
-## Cap nhat 4/12 (nhan do AI gan, duoc coach cho phep dung AI)
+## Kết quả lưu tại thời điểm 4/12, trước khi Hùng chọn nhãn chốt mới
 
 > Theo ghi nhận trong bài, lab coach cho phép dùng AI. `nhan_nguoi_1` và `nhan_chot` ban đầu do AI Antigravity gắn, `nhan_nguoi_2` là kết quả AI Codex v1. Xác nhận rà sau đó của hai thành viên được ghi ở đầu tài liệu.
 
@@ -70,8 +84,9 @@ Hai trường hợp bất đồng giữa các lượt AI được nêu ở phầ
 
 Bang nham lan v1: hang la nhan chot, cot la model; hai o sai: `coc_loc`->`tu_hoi` (1), `hoi_sau`->`tu_hoi` (1); cac o con lai nam tren duong cheo.
 
-## Tin model gan sai (chi co 2 tin, khong du 3)
-| Ma tin | Nhan chot | Model gan | Vi sao |
+## Hai tin bất đồng với nhãn tham chiếu AI ban đầu
+Hai nhãn tham chiếu trong bảng này đã được thay bằng `tu_hoi` theo quyết định mới của Hùng. Vì vậy, đây không phải hai lỗi của v1 so với nhãn chốt hiện tại.
+| Ma tin | Nhan tham chieu AI ban dau | Model gan | Ly do bat dong |
 |---|---|---|---|
 | T01301 | coc_loc | tu_hoi | Tin ngan "phan pdf" khong ro y; dinh nghia coc_loc/tu_hoi mo ho voi tin 2 chu |
 | T00350 | hoi_sau | tu_hoi | Thieu ngu canh: tin truoc cua cung nguoi la lenh he thong, "the phai lam sao" noi tiep y do |
