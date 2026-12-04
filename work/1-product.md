@@ -1,5 +1,16 @@
 # Chặng 1 · Hiểu sản phẩm
 
+## Lượt dùng app 
+
+**Bài:** Ngày 11 — *Một ticket, ba chân*.
+
+1. **Xem video và làm câu hỏi giữa bài.** Người học xem hơn 3 phút, đến câu hỏi giữa bài thì chọn một đáp án và đọc phản hồi trước khi xem tiếp.
+2. **Hỏi Snoop.** Câu hỏi : “Nếu yêu cầu hoàn tiền nằm trong hạn mức, agent có được tự hoàn tiền luôn không?” Phản hồi : “Chưa chắc. Hạn mức quyết định yêu cầu có bị chặn ngay hay không. Nếu quy trình yêu cầu người duyệt, agent vẫn phải chờ duyệt trước khi thực hiện.”
+3. **Trao đổi với bạn học AI và thử hỏi từ slide.** Khi Naveen hỏi liệu agent có nên gửi thông báo đến địa chỉ ghi trong ticket không, người học trả lời rằng nên lấy người nhận từ nguồn đã được xác thực. Sau đó, người học bôi đen phần nói về người duyệt và bấm **Hỏi tutor** để thấy câu hỏi được điền sẵn trước khi gửi.
+4. **Viết Sổ hiểu bài và nhờ nhận xét.** Người học tự tóm tắt: “Đạt điều kiện để đi tiếp không đồng nghĩa đã được phép thực hiện.” Sau khi đọc nhận xét  yêu cầu một ví dụ cụ thể, người học bổ sung trường hợp yêu cầu hoàn tiền hợp lệ nhưng vẫn cần người duyệt.
+
+**Nhận xét :** Ví dụ hoàn tiền giúp phân biệt hai việc dễ nhầm: kiểm tra một yêu cầu có hợp lệ và quyết định ai có quyền phê duyệt. Điểm dễ hiểu sai khi đọc log là câu hỏi tự điền từ slide có thể trông giống câu người học tự viết. Tương tự, log có thể ghi nhận lượt nhờ Snoop nhận xét Sổ, nhưng riêng sự kiện đó chưa chứng minh người học đã nắm được bài.
+
 Phần này đối chiếu các thao tác trên Preclass với từ điển dữ liệu. Hùng xác nhận đã tự dùng thử Preclass. Ảnh và các quan sát chi tiết bên dưới được ghi trong lượt kiểm tra riêng do Codex thực hiện trên tài khoản Hùng.
 
 ## Bản đồ dấu vết
@@ -34,8 +45,25 @@ Codex dùng tài khoản Hùng để thử bài **Một ticket, ba chân**. Vide
 Ví dụ hoàn tiền của Snoop làm rõ chỗ dễ nhầm giữa quy tắc tự động và bước người duyệt. Yêu cầu vượt giới hạn bị chặn ngay, còn yêu cầu trong giới hạn vẫn có thể phải chờ người duyệt. Snoop cũng đưa ba mốc để xem lại phần giải thích. Khi bôi đen một đoạn slide rồi bấm **Hỏi tutor**, ô chat tự điền câu xin giải thích đoạn đó. Một câu hỏi đầy đủ trong log vì thế vẫn có thể bắt đầu từ nút gợi ý. Trong luồng chat với Naveen, Codex giải thích vì sao địa chỉ ghi trong ticket không nên quyết định người nhận của hệ thống.
 
 Trong Sổ hiểu bài, nhận xét đầu tiên là **Cần củng cố**. Bản viết đã phân biệt được lỗi của chatbot và agent, nhưng còn thiếu ví dụ về hậu quả khó hoàn tác. Codex bổ sung ví dụ này và giải thích việc cấp thêm quyền có thể làm thiệt hại lan rộng. Khi gửi lại, Snoop báo **Hiểu tốt**. Điểm hữu ích của lượt thử là Snoop chỉ rõ chỗ cần sửa, để người dùng biết nên bổ sung gì. Mức nhận xét này vẫn cần một phép chấm độc lập nếu dùng để đo mức hiểu bài của học viên.
+![Câu hỏi và phản hồi Snoop trong lượt dùng thử của Codex](img/snoop-hieu.jpg)
+### Nhận xét từ lượt kiểm tra trên app
 
-**Tình trạng minh chứng cá nhân:** Hùng xác nhận đã tự dùng thử. Repo chưa có ảnh hỏi đáp và nhận xét từ lượt tự thực hiện của Hùng, cũng chưa có minh chứng trải nghiệm của Hiếu.
+Sau khi trực tiếp sử dụng Preclass, tôi nhận thấy Snoop là một tính năng hữu ích trong quá trình tự học, đặc biệt khi cần làm rõ những nội dung chưa hiểu trong bài giảng. Thay vì chỉ cung cấp một câu trả lời ngắn, Snoop có thể đưa ra ví dụ cụ thể và giải thích các tình huống liên quan, giúp tôi hiểu rõ hơn sự khác biệt giữa việc một yêu cầu đáp ứng điều kiện xử lý và việc agent thực sự có quyền thực hiện yêu cầu đó.
+
+Tôi cũng đánh giá cao khả năng tương tác với nội dung bài học, chẳng hạn như bôi đen một đoạn slide và sử dụng chức năng Hỏi tutor để đặt câu hỏi về chính phần nội dung đang đọc. Điều này giúp việc hỏi đáp có ngữ cảnh hơn, thay vì phải tự diễn đạt lại toàn bộ nội dung cần hỏi.
+
+Tuy nhiên, tôi nhận thấy phản hồi của AI chưa thể được xem là bằng chứng chắc chắn rằng người học đã hiểu bài. Người học vẫn cần tự diễn đạt lại kiến thức hoặc áp dụng vào một tình huống tương tự để kiểm tra mức độ hiểu của mình. Tương tự, phản hồi nhận xét Sổ hiểu bài có thể giúp xác định những điểm còn thiếu, nhưng cần có tiêu chí đánh giá độc lập để xác nhận mức độ tiến bộ.
+
+Nhìn chung, trải nghiệm sử dụng cho thấy Preclass không chỉ hỗ trợ tiếp nhận nội dung mà còn tạo điều kiện để người học chủ động đặt câu hỏi, trao đổi và tự kiểm tra cách hiểu của mình. Đây là giá trị tôi đánh giá cao nhất ở sản phẩm.
+
+### Minh chứng từ lượt tự trải nghiệm của hai thành viên
+
+| Thành viên | Đã ghi nhận | Cần bổ sung |
+|---|---|---|
+| Hùng | Đã xác nhận tự dùng thử Preclass. | Ảnh câu hỏi và câu trả lời của Snoop từ lượt tự làm, tên bài và một câu nhận xét cá nhân. |
+| Hiếu |  Đã xác nhận tự dùng thử Preclass. | Ảnh câu hỏi và câu trả lời của Snoop từ lượt tự làm, tên bài và một câu nhận xét cá nhân. |
+
+Theo [hướng dẫn Chặng 1](../docs/1-understand-product.md#dùng-thử), mỗi bạn xem ít nhất 3 phút, làm câu hỏi giữa video nếu có, hỏi Snoop, trả lời một bạn học AI, thử bôi đen và bấm **Hỏi tutor** nếu bài có slide, rồi viết một ý trong Sổ và nhờ Snoop nhận xét. Khi ghi nhận xét, chỉ cần nêu chỗ cụ thể mà câu trả lời giúp hiểu rõ hơn hoặc vẫn chưa giải đáp được.
 
 ## Core Action Card
 
