@@ -12,3 +12,5 @@ Lượt bổ sung của Codex kiểm tra độ phủ trên 10 cặp bằng một
 Codex sau đó chạy mô hình tại máy để dự đoán nhãn A cho đủ 44 tin, tách tập đo theo người học và loại bốn người cần dự đoán khỏi dữ liệu huấn luyện. Việc so với nhãn AI cho biết mức khớp với lượt chạy thử. Kiểm tra 20 câu trả lời chỉ xác nhận có phản hồi và dò mẫu từ chối, chưa chấm nội dung.
 
 Codex đọc và nhận xét thêm bốn phản hồi thuộc hai hồ sơ P1 và P3. Nhận xét chỉ xét độ phù hợp và độ rõ dựa trên nội dung đã có. Các mốc và tiêu chí riêng của bài giảng chưa được xác nhận.
+
+Sau khi được phép đọc thêm dữ liệu đã ẩn danh, Codex đọc đủ 44 tin, gắn nhãn A theo nội dung và đánh giá năm phản hồi đầu của mỗi hồ sơ. Kiểm tra từ khóa ban đầu bỏ sót T01765 và T01768. Bản phân tích mới nêu cụ thể trường hợp thiếu ngữ cảnh và trường hợp chuyển sang câu hỏi khác.

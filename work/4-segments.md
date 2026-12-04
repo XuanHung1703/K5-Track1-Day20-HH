@@ -65,18 +65,50 @@ Với mỗi hồ sơ, chọn năm tin đầu theo thời gian. **20/20** có n�
 
 Tái lập bằng `python work/analysis/profile_chat.py` với scikit-learn 1.9.1. Chương trình xuất mã tin, nhãn và số đếm.
 
-### Đọc và nhận xét nội dung bốn phản hồi
+### Đọc hội thoại của bốn hồ sơ
 
-Codex đọc bốn cặp tin–phản hồi đã có mã trong mẫu nhãn Chặng 3 của P1 và P3. Bảng đánh giá mức đáp ứng câu hỏi, độ rõ và dấu hiệu từ chối. Các mốc bài giảng hoặc tiêu chí riêng của lớp cần nguồn bài giảng để xác nhận. Mẫu chọn theo dữ liệu đã có, chỉ đại diện cho bốn trường hợp này.
+Codex đã đọc và gắn nhãn A cho cả 44 tin trong kỳ. Bảng dưới dùng nhãn sau khi đọc nội dung, khác với kết quả mô hình thống kê ở trên. Từ giờ gửi tin và ngày học trong log, chỉ suy ra được thời điểm tương tác với trợ giảng. [CSV mã tin và nhãn](3-labeling/pro-profile-ai-review.csv).
 
-| Hồ sơ · mã tin | Đáp ứng câu hỏi | Độ rõ và điểm cần sửa | Từ chối |
-|---|---|---|---|
-| P1 · T01890 | Phản hồi trực tiếp việc xử lý lỗi sau khi khóa code. | Nêu rõ cách ghi lỗi vào danh sách rủi ro. Nên nói ngay rằng quy tắc áp dụng sau thời điểm khóa trong bài tập cụ thể. Mốc giờ chưa được đối chiếu. | Không |
-| P1 · T01903 | Giải thích ASR và lý do vượt ngưỡng thì không qua cổng đánh giá. | Công thức dễ đọc. Nên định nghĩa lượt tấn công thành công theo rubric của bộ kiểm thử, vì một lượt có thể bị tính là thành công trong kiểm thử dù chưa gây hậu quả thực tế. Ngưỡng cụ thể không xuất hiện trong câu trả lời. | Không |
-| P3 · T01749 | Giải thích giới hạn kiến thức của mô hình và nêu cách bổ sung dữ liệu mới. | Ví dụ tra cứu làm rõ cách khắc phục. Nên phân biệt mốc dữ liệu, thời điểm kết thúc huấn luyện và ngày phát hành. Ba thời điểm có thể khác nhau. | Không |
-| P3 · T01756 | Đưa ra số trace khởi đầu và dấu hiệu dừng khi các nhóm lỗi đã ổn định. | Có điều kiện dừng dễ áp dụng. Các mốc đếm nên được ghi là kinh nghiệm gợi ý, phụ thuộc độ đa dạng của tập trace. | Không |
+| Hồ sơ | Ngày học có tin · giờ gửi (VN) | Tự hỏi | Đáp ngắn | Cộc lốc | Bấm nút | Hỏi sâu | Nêu ý riêng |
+|---|---|---:|---:|---:|---:|---:|---:|
+| P1 | Ngày 15 · 10h, 11h, 22h | 3 | 7 | 0 | 0 | 0 | 3 |
+| P2 | Ngày 3, 5 · 12h | 1 | 2 | 0 | 0 | 4 | 1 |
+| P3 | Ngày 1, 2, 9, 13 · 00h, 09h, 20h, 23h | 8 | 1 | 1 | 0 | 3 | 1 |
+| P4 | Ngày 13 · 10h, 11h | 2 | 1 | 2 | 2 | 1 | 1 |
 
-Cả **4/4** phản hồi đều đề cập trực tiếp chủ đề người học đưa ra và **0/4** có lời từ chối. Hai mã T01890 và T01749 cũng được kiểm tra tự động ở bảng trên. Phép đọc này bổ sung kiểm tra độ rõ và độ phù hợp, nhưng chưa phủ năm phản hồi cho mỗi hồ sơ.
+- **Hỏi tiếp cho thấy điểm chưa hiểu cụ thể.** P2 nhiều lần yêu cầu ví dụ về cách xử lý kết quả công cụ (T01725, T01728). P3 chuyển từ hỏi cấu trúc sang yêu cầu cách giải thích đơn giản hơn về eval harness (T01759, T01760). Nên cho người học chọn dạng giải thích khác sau khi nội dung ban đầu chưa rõ.
+- **Nêu ý riêng có thể đi cùng nhầm lẫn.** P1 phân biệt điều kiện bắt buộc và việc còn tồn bằng cách nêu trách nhiệm và hạn xử lý (T01901). P4 thử giải thích sự khác nhau giữa chạy lại và làm lại bằng tỷ lệ cụ thể (T01766), nhưng nguyên nhân phải chạy lại chưa chính xác theo lời giải sau đó (T01769). Câu trả lời nên chỉ ra cụ thể phần đúng và phần hiểu sai.
+
+Nhóm chủ động tiềm năng có **24/31** người phủ ≥90% ít nhất một video, so với **76/283** ở hai nhóm còn lại. Khác biệt này là mô tả hành vi. Chỉ bốn hồ sơ được đọc sâu, nên chưa ước lượng được tỷ lệ hỏi sâu của cả nhóm chủ động hay số đông.
+
+### Đánh giá nội dung 20 phản hồi
+
+Codex đọc năm phản hồi đầu theo thời gian của mỗi hồ sơ. Mức **Đạt** nghĩa là trả lời trực tiếp và đủ rõ theo ngữ cảnh có trong log. **Một phần** nghĩa là thiếu phần người học hỏi, giả định quá mức hoặc lặp lại cách giải thích khi người học cần cách khác. Mốc giờ và đáp án riêng của lớp vẫn cần đối chiếu tài liệu bài giảng.
+
+| Hồ sơ · mã tin | Mức đáp ứng | Nhận xét về độ rõ và từ chối |
+|---|---|---|
+| P1 · T01889 | Đạt | Giải thích lựa chọn pilot và lý do chưa thể đưa vào production. Chưa đối chiếu đáp án B với đề gốc. |
+| P1 · T01890 | Đạt | Nêu việc cần làm sau khi khóa code. Nên nói rõ phạm vi của quy tắc ngay từ đầu. |
+| P1 · T01891 | Đạt | Xác nhận cách xử lý lỗi sau khóa code và chỉ rõ nơi ghi nhận lỗi. |
+| P1 · T01892 | Đạt | Giải thích các phần nào được ghép và chúng thay thế gì trong khung chung. |
+| P1 · T01893 | Một phần | Nêu rằng thiếu 2% sẽ trượt, nhưng không chỉ cách đo 98% hay tìm phần còn thiếu. |
+| P2 · T01652 | Một phần | Câu hỏi gợi mở đúng tình huống, nhưng chưa làm rõ vai trò của công cụ, agent và giao diện khi báo sai trạng thái. |
+| P2 · T01653 | Đạt | Phân biệt yêu cầu sản phẩm với đặc tả đánh giá, có ví dụ minh họa. |
+| P2 · T01725 | Một phần | Giải thích điểm cần lọc, nhưng giả định người học vừa chọn A và chưa đưa ví dụ mới như họ yêu cầu. |
+| P2 · T01726 | Một phần | Nhắc lại lý do lọc kết quả công cụ, chưa đổi cách giải thích sau tín hiệu chưa hiểu. |
+| P2 · T01727 | Một phần | Nêu cơ chế nhưng vẫn chủ yếu lặp lại lời giải trước và tiếp tục hỏi ngược. |
+| P3 · T01749 | Đạt | Ví dụ tra cứu phù hợp. Nên phân biệt mốc dữ liệu với thời điểm kết thúc huấn luyện và ngày phát hành. |
+| P3 · T01750 | Đạt | Giải thích rõ hai bước mở rộng rồi thu hẹp qua hai giai đoạn. |
+| P3 · T01752 | Đạt | Phân biệt quá trình eval với chỉ số do phép đánh giá tạo ra. |
+| P3 · T01753 | Đạt | Trả lời trực tiếp vai trò gợi ý của LLM và việc con người cần rà, đặt tên. |
+| P3 · T01754 | Đạt | Giữ câu trả lời nhất quán khi người học lặp lại cùng câu hỏi. |
+| P4 · T01765 | Không đủ ngữ cảnh | Trợ giảng giới hạn phạm vi. Nội dung người học đã bị che nên không thể xác định có từ chối nhầm. |
+| P4 · T01766 | Một phần | Hỏi ngược về điểm dễ nhầm, chưa chỉ ra trực tiếp cách phân biệt chạy lại với làm lại. |
+| P4 · T01767 | Đạt | Nêu rõ chi phí và mẫu số. Phép chia 61,2/700 phù hợp với kết quả xấp xỉ 0,087. |
+| P4 · T01768 | Chưa đạt | Chuyển sang câu hỏi chi phí ticket và yêu cầu hỏi lại, dù lượt trước tạo ngữ cảnh về chạy lại. |
+| P4 · T01769 | Đạt | Khi người học lặp lại, phân biệt lỗi lúc chạy với kết quả sai cần làm lại. |
+
+Trong 20 phản hồi có **12 đạt, 6 một phần, 1 chưa đạt và 1 không đủ ngữ cảnh**. T01765 có giới hạn phạm vi và T01768 có né câu hỏi mà bộ dò từ khóa trước đó bỏ sót. Đây là đánh giá của Codex trên bốn hồ sơ, chưa có lượt chấm độc lập của hai thành viên.
 
 ### Trả lời sếp — dự thảo từ số liệu
 
@@ -92,4 +124,4 @@ Cả **4/4** phản hồi đều đề cập trực tiếp chủ đề người 
 
 **Tracking còn thiếu:** ghi thời điểm buổi lớp và kết quả bài kiểm tra hiểu bài độc lập trước–sau để biết người học có hiểu trước buổi học hay không.
 
-**Chưa hoàn thành Gate 4.** Đã có nhãn dự đoán cho toàn bộ tin của bốn hồ sơ, kiểm tra sơ bộ 20 phản hồi và đọc kỹ bốn phản hồi thuộc hai hồ sơ. Còn thiếu phần đọc sâu toàn bộ hội thoại và chấm đủ năm phản hồi cho mỗi hồ sơ.
+Phần phân tích Chặng 4 đã có 44 nhãn theo nội dung, 20 lượt chấm phản hồi và ví dụ theo mã tin. Đề còn yêu cầu mỗi thành viên tự đọc hai hồ sơ.
