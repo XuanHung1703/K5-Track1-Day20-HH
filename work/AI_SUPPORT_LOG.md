@@ -14,3 +14,5 @@ Codex sau đó chạy mô hình tại máy để dự đoán nhãn A cho đủ 4
 Codex đọc và nhận xét thêm bốn phản hồi thuộc hai hồ sơ P1 và P3. Nhận xét chỉ xét độ phù hợp và độ rõ dựa trên nội dung đã có. Các mốc và tiêu chí riêng của bài giảng chưa được xác nhận.
 
 Sau khi được phép đọc thêm dữ liệu đã ẩn danh, Codex đọc đủ 44 tin, gắn nhãn A theo nội dung và đánh giá năm phản hồi đầu của mỗi hồ sơ. Kiểm tra từ khóa ban đầu bỏ sót T01765 và T01768. Bản phân tích mới nêu cụ thể trường hợp thiếu ngữ cảnh và trường hợp chuyển sang câu hỏi khác.
+
+Codex dùng Microsoft Edge để kiểm tra bài Ngày 11 trên Preclass. Giao diện chấm một checkpoint, soạn câu hỏi từ phần chữ được bôi đen và nhận xét hai phiên bản của một ý viết trong sổ. Chặng 1 ghi rõ Codex thực hiện và phân biệt phản hồi trên giao diện với các trường có trong bản xuất lab.

@@ -12,6 +12,9 @@ Phần này ghi lại lượt dùng thử của Codex trên tài khoản Hùng v
 | Tua video | `04_video_events.csv`, `video_seeked` | `tua_tu_giay`, `tua_den_giay`, `tua_qua_cau_hoi` | Ghi nhận tua; không biết lý do hay người học có hiểu đoạn bỏ qua. |
 | Hỏi trợ giảng | `05_tutor_chat.csv` | `ma_tin`, `kenh`, `kieu`, `cau_hoc_vien_viet`, `cau_ai_tra_loi` | Có tin và phản hồi; không mặc định tin do nút tạo là tự hỏi, không khẳng định trả lời giúp hiểu. |
 | Bạn học AI lên tiếng | `06_ai_classmate_messages.csv` | `agent`, `loi_ai_ma`, `vi_tri_trong_video_giay` | Biết lời xuất hiện, không chứng minh học viên đọc hoặc phản hồi. |
+| Trả lời bạn học AI | `05_tutor_chat.csv` nối với `06_ai_classmate_messages.csv` | `kenh`, `kieu`, `dang_tra_loi_loi_ai_ma`, `loi_ai_ma` | Ghi nhận tin trả lời trong khung trao đổi. Lượt AI tự lên tiếng trong file 06 chỉ cho thấy lời đó xuất hiện. |
+| Bôi đen chữ rồi bấm Hỏi tutor | `05_tutor_chat.csv` nếu câu được gửi | `cau_hoc_vien_viet`, `kenh`, `kieu` | Mẫu câu tự điền là dấu hiệu để tách tin bấm nút. Một bản nháp chưa gửi không tạo tin trong file 05. |
+| Gửi đáp án checkpoint giữa video | Bản xuất không có cột đáp án hoặc kết quả checkpoint | `04.tua_qua_cau_hoi`, `05.dang_lam_bai` là dấu vết gián tiếp | Preclass có hiển thị đúng/sai. Log tua và trạng thái lúc hỏi AI không đủ để tính tỷ lệ trả lời đúng. |
 | Viết sổ và nhờ nhận xét | `07_notebook_entries.csv`, `08_notebook_events.csv` | `y_chinh`, `che_do`, `so_lan_nho_nhan_xet`, `su_kien` | Có dấu vết viết và nhận xét; không chắc hiểu đúng và ghi nhớ lâu. |
 
 ## Lượt dùng thử trên Preclass
@@ -23,6 +26,15 @@ Codex hỏi Snoop cách LLM dự đoán token tiếp theo và vì sao câu trả
 Trong Sổ hiểu bài, Codex viết một ý phân biệt AI, machine learning và LLM. Snoop đánh dấu “Hiểu tốt” rồi gợi ý phân biệt LLM với chatbot và AI tạo sinh. Giao diện cũng nói nhận xét này không tính vào điểm hay mức nắm vững. Vì vậy, bài phân tích dùng lượt viết và lượt nhận xét để đo hành vi sử dụng sổ.
 
 ![Câu hỏi và phản hồi Snoop trong lượt dùng thử của Codex](img/snoop-hung.jpg)
+
+### Lượt dùng thử Ngày 11 trên Microsoft Edge
+
+Codex tiếp tục trên tài khoản Hùng, trong bài **Một ticket, ba chân**. Video phát đến **03:34** và dừng ở checkpoint. Codex chọn **B** và Preclass xác nhận **Chính xác**. Đây là kết quả của một lượt trả lời thử do Codex thực hiện.
+
+- **Trao đổi với Snoop.** Codex hỏi khác biệt giữa guardrail tự động và bước người duyệt. Phản hồi phân biệt hai quyết định bằng một ví dụ hoàn tiền có số cụ thể, đồng thời gắn ba liên kết về phần bài giảng liên quan. Ví dụ giúp làm rõ vì sao một yêu cầu vượt giới hạn bị chặn còn yêu cầu trong giới hạn vẫn có thể cần duyệt.
+- **Bôi đen slide.** Sau khi chọn chữ và bấm **Hỏi tutor**, ô chat tự điền câu yêu cầu giải thích đoạn đã chọn và gắn chế độ hỏi riêng Snoop. Quy trình này cho thấy cách một câu có nội dung học tập vẫn có thể xuất phát từ nút gợi ý.
+- **Trả lời bạn học AI.** Codex trả lời Naveen trong đúng luồng rằng địa chỉ do người ngoài viết trong ticket không nên quyết định người nhận. Giao diện hiển thị tin đã gửi dưới dạng trả lời Naveen.
+- **Sổ hiểu bài.** Lần đầu, Snoop báo **Cần củng cố** và yêu cầu nêu rõ hậu quả khó hoàn tác. Codex bổ sung ví dụ và giải thích phạm vi thiệt hại khi cấp thêm quyền. Sau lần nhận xét thứ hai, giao diện báo **Hiểu tốt**. Kết quả này cho thấy vòng phản hồi và sửa bài hoạt động trong lượt thử. Để đo mức hiểu bài của học viên, cần một phép chấm độc lập.
 
 **Tình trạng minh chứng cá nhân:** Hùng chưa trực tiếp trải nghiệm. Chưa có minh chứng trải nghiệm của Hiếu trong repo. Trải nghiệm sản phẩm do từng thành viên thực hiện vẫn là yêu cầu riêng của đề.
 
