@@ -36,10 +36,10 @@ Core job: chuẩn bị để hiểu nội dung trước buổi học và nhận 
 
 | Phạm vi | Core action | Core value event đề xuất | Lý do |
 |---|---|---|---|
-| Cả sản phẩm | Người học chuẩn bị nội dung, giải thích lại ý chính và làm rõ điểm chưa hiểu. | Giải thích đúng một ý sau khi học, cần đánh giá bổ sung. | Mở ứng dụng không xác nhận đã hiểu. |
-| Video | Xem phần liên quan và kiểm tra ý chính. | Giải thích hoặc trả lời đúng về nội dung đã xem. | Video tới cuối có thể do tua hoặc để chạy. |
-| Trợ giảng | Hỏi để làm rõ điểm chưa hiểu và kiểm tra câu trả lời. | Giải thích hoặc áp dụng được ý sau trao đổi. | AI trả lời không chứng minh câu đúng hoặc người học đã hiểu. |
-| Sổ hiểu bài | Viết lại một ý bằng lời mình, sửa khi cần. | Bản viết đúng theo tiêu chí rõ ràng. | Mở sổ hoặc viết chữ chưa đủ chứng minh hiểu. |
+| Cả sản phẩm | Người học chuẩn bị một chủ đề trước buổi lớp; xong khi giải thích được một ý trọng tâm bằng lời mình và chỉ ra điều còn vướng. | Giải thích đúng một ý trước buổi lớp, chấm theo rubric. | Mở ứng dụng không xác nhận đã hiểu. |
+| Video | Người học xem đoạn liên quan tới một ý trọng tâm; xong khi kiểm tra được ý đó bằng một câu tự giải thích hoặc câu hỏi nội dung. | Trả lời đúng câu hỏi kiểm tra ý vừa xem. | Video tới cuối có thể do tua hoặc để chạy. |
+| Trợ giảng | Người học nêu một điểm chưa rõ, đối chiếu phản hồi với bài giảng; xong khi giải thích hoặc áp dụng được ý mà không chép lại câu AI. | Giải thích đúng hoặc giải được câu tương tự sau lượt hỏi. | AI trả lời không chứng minh câu đúng hoặc người học đã hiểu. |
+| Sổ hiểu bài | Người học viết lại một ý bằng lời mình, sửa khi cần; xong khi ý chính đúng và có thể nêu một ví dụ phù hợp. | Bản viết đạt tiêu chí chính xác và diễn đạt độc lập. | Mở sổ hoặc viết chữ chưa đủ chứng minh hiểu. |
 
 Những value event này là mục tiêu đề xuất; dữ liệu hiện có chỉ cung cấp dấu hiệu gián tiếp.
 
@@ -47,4 +47,4 @@ Những value event này là mục tiêu đề xuất; dữ liệu hiện có ch
 
 Giả thuyết: đo theo buổi học hoặc tuần có thể phù hợp hơn mặc định đo hằng ngày. Dữ liệu không có lịch lớp nên chưa thể xác nhận.
 
-Thăm dò `02_app_sessions.csv`: có 1.939 dòng `session_started`, trong đó 380 dòng vào 09:00–09:59 và 198 dòng vào 14:00–14:59, giờ Việt Nam. Đây là số phiên thô chưa lọc test/UAT/nội bộ, không phải số người; chưa chứng minh nhịp theo buổi hoặc tuần. Hiếu cần bổ sung phân tích theo ngày sau khi thống nhất luật lọc.
+Sau khi loại `dev` và `labcoach-k3`, `02_app_sessions.csv` ghi **652** sự kiện `session_started` trong kỳ 17–30/11: **272** phiên trong 17–23/11 và **380** phiên trong 24–30/11. Gộp hai tuần theo thứ (mỗi thứ xuất hiện hai lần): thứ Sáu **143**, thứ Ba **121**, so với thứ Năm **55** và Chủ nhật **56**. Hai giờ có số phiên cao nhất là **09:00–09:59 (62)** và **14:00–14:59 (52)**, giờ Việt Nam. Đây là số phiên, không phải số người; có thể chịu ảnh hưởng lịch buổi học hoặc kỳ phát hành. Dùng nhịp **tuần** cho retention để không đòi người học quay lại hằng ngày, nhưng chưa thể kết luận nhịp bám lịch lớp vì không có lịch lớp trong bản xuất. [Luật lọc và nguồn số](2-metrics-dashboard.md).
