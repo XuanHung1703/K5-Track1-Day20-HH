@@ -1,5 +1,23 @@
 # Độ khớp (Chặng 3)
 
+## Kết quả AI chạy thử — chưa có ground truth
+
+Codex gắn nhãn [300 tin mẫu](labels.csv) và [30 tin phiếu](model-hand-v1.csv). Chọn mẫu seed 20, sau lọc `dev` và `labcoach-k3`. Kiểm tra có **300 mã duy nhất**, đúng mẫu đã chọn; các tin khớp hai mẫu nút có nhãn A `bam_nut`. Có 6 tin trùng giữa hai tập, cả 6 trùng nhãn A và B giữa hai lượt gắn của cùng trợ lý. Đây là kiểm tra tính nhất quán trên 6 tin, **không phải độ chính xác, không độc lập và không thay thế nhãn người**.
+
+| Nhãn A | Số trong 300 | Tỷ lệ |
+|---|---:|---:|
+| `tu_hoi` | 127 | 42,3% |
+| `bam_nut` | 66 | 22,0% |
+| `dap_ngan` | 30 | 10,0% |
+| `coc_loc` | 27 | 9,0% |
+| `ngoai_bai` | 26 | 8,7% |
+| `neu_y_rieng` | 18 | 6,0% |
+| `hoi_sau` | 6 | 2,0% |
+
+Nhãn B: `hieu_khai_niem` 136, `khac` 53, `phan_hoi_thao_luan` 38, `dinh_huong_lop` 28, `lam_bai` 26, `vi_du_ung_dung` 14, `tai_khoan_ky_thuat` 5. `khac` là 17,7%, chưa đạt mục tiêu bộ B. Lượt mẫu ban đầu thiếu tin trước; chỉ 11 trường hợp nghi hỏi tiếp được bổ sung ngữ cảnh, trong đó sửa 6 nhãn. Phân bố này là **thử nghiệm chưa được xác thực**, có thể bỏ sót tin hỏi sâu và sai nhãn khác.
+
+Độ khớp người–người, model–người, bảng nhầm lẫn, ba lỗi đã xác nhận và so sánh v1/v2 **chưa tính được** vì cả ba cột nhãn người và nhãn chốt trên phiếu còn trống. Không coi nhãn AI làm đáp án chuẩn. Hai thành viên cần tự gắn độc lập rồi chốt; sau đó so AI v1 với 15 tin đầu, phân tích lỗi, sửa prompt và đánh giá trên 15 tin sau.
+
 | So sánh | Khớp / 30 | % |
 |---|---|---|
 | Người 1 với người 2 (trước khi chốt) | | |

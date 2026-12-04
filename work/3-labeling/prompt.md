@@ -1,6 +1,6 @@
 # Prompt gắn nhãn
 
-**Bản chuẩn bị:** chưa chạy model; nhãn AI không thay thế nhãn tay độc lập. Bộ nhãn B cần kiểm tra trên 50 tin trước khi chốt. Không báo độ chính xác khi chưa có nhãn chốt độc lập.
+**Bản chạy thử:** Codex (GPT-6 theo môi trường phiên này), gắn nhãn trực tiếp trong cuộc trò chuyện; 300 tin ngẫu nhiên seed 20 sau lọc `dev` và `labcoach-k3`, cộng 30 tin phiếu, trong đó có 6 tin trùng. Nhãn AI không thay thế nhãn tay độc lập. Không báo độ chính xác khi chưa có nhãn chốt độc lập.
 
 ## Prompt v1 dự thảo
 
@@ -39,6 +39,6 @@ Choose one provisional B label for the primary need:
 Use the need expressed, not an invented motivation; note uncertainty briefly.
 ```
 
-**Phiên bản 2:** chỉ sửa sau khi phân tích lỗi trên 15 tin đầu có nhãn chốt, rồi đánh giá trên 15 tin sau; hiện chưa có nhãn chốt để đo.
+**Thực tế chạy:** với 30 tin phiếu có cung cấp tin trước của học viên; với mẫu 300, lượt đầu chỉ cung cấp tin hiện tại và lời AI được trả lời, chưa cung cấp đầy đủ tin trước. Sau đó lọc 11 trường hợp có từ nối và tin trước để xem thêm, sửa 6 nhãn A thành `hoi_sau`. Cách lọc chưa bao phủ mọi tin cần ngữ cảnh nên các nhãn vẫn có thể sai. Hai file kết quả là các lượt AI, không phải hai người.
 
-**Model và phạm vi chạy:** chưa xác định; chỉ điền sau khi thực sự chạy.
+**Phiên bản 2:** chưa có; chỉ sửa sau khi phân tích lỗi trên 15 tin đầu có nhãn chốt, rồi đánh giá trên 15 tin sau. Hiện chưa có nhãn chốt để đo.
