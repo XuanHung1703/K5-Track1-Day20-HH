@@ -1,6 +1,6 @@
 # Chặng 1 · Hiểu sản phẩm
 
-Phần này ghi lại lượt dùng thử của Codex trên tài khoản Hùng và đối chiếu với từ điển dữ liệu. Chưa có bản ghi trải nghiệm do các thành viên trực tiếp thực hiện.
+Phần này đối chiếu các thao tác trên Preclass với từ điển dữ liệu. Hùng xác nhận đã tự dùng thử Preclass. Ảnh và các quan sát chi tiết bên dưới được ghi trong lượt kiểm tra riêng do Codex thực hiện trên tài khoản Hùng.
 
 ## Bản đồ dấu vết
 
@@ -35,7 +35,7 @@ Ví dụ hoàn tiền của Snoop làm rõ chỗ dễ nhầm giữa quy tắc t�
 
 Trong Sổ hiểu bài, nhận xét đầu tiên là **Cần củng cố**. Bản viết đã phân biệt được lỗi của chatbot và agent, nhưng còn thiếu ví dụ về hậu quả khó hoàn tác. Codex bổ sung ví dụ này và giải thích việc cấp thêm quyền có thể làm thiệt hại lan rộng. Khi gửi lại, Snoop báo **Hiểu tốt**. Điểm hữu ích của lượt thử là Snoop chỉ rõ chỗ cần sửa, để người dùng biết nên bổ sung gì. Mức nhận xét này vẫn cần một phép chấm độc lập nếu dùng để đo mức hiểu bài của học viên.
 
-**Tình trạng minh chứng cá nhân:** Hùng chưa trực tiếp trải nghiệm. Chưa có minh chứng trải nghiệm của Hiếu trong repo. Trải nghiệm sản phẩm do từng thành viên thực hiện vẫn là yêu cầu riêng của đề.
+**Tình trạng minh chứng cá nhân:** Hùng xác nhận đã tự dùng thử. Repo chưa có ảnh hỏi đáp và nhận xét từ lượt tự thực hiện của Hùng, cũng chưa có minh chứng trải nghiệm của Hiếu.
 
 ## Core Action Card
 
