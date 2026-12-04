@@ -13,3 +13,5 @@
 | `khac` | Tin không rõ nhu cầu học hoặc không nhằm học tập. | T00751 | T00349 | Với `dinh_huong_lop`: chỉ chọn khác khi không thể xác định một nhu cầu học hay vận hành. |
 
 Một tin chỉ chọn một nhu cầu chính theo thứ tự ưu tiên ở cột phân biệt; quy tắc còn cần con người kiểm tra. Trong 50 tin đầu, `khac` là **6/50 = 12%**, vượt mục tiêu dưới 10%; trên 300 tin là **53/300 = 17,7%**. Không gộp hay đổi nhãn chỉ để đạt ngưỡng; cần xem lại cách thiết kế bộ B với nhóm.
+
+Đối chiếu nhãn A trong 53 tin `khac` của mẫu 300 cho thấy 27 tin là `coc_loc`, 25 tin là `ngoai_bai` và một tin là `dap_ngan`. Các nhóm này cho thấy vì sao cần xem lại trường hợp không thể xác định nhu cầu và trường hợp không nhằm học tập. Số đếm sử dụng nhãn A do model tạo, nên cần đọc nội dung và ngữ cảnh trước khi sửa nhãn B. Không thể suy ra phân loại nhu cầu chỉ từ nhãn A.

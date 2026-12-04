@@ -6,6 +6,8 @@ Hùng xác nhận đã đọc cả 30 tin và đồng ý với toàn bộ nhãn 
 
 Sau cập nhật này, model v1 trùng nhãn chốt **30/30**. Hai cột nhãn ban đầu vẫn khớp nhau **28/30**. Model v2 trên 15 tin cuối trùng nhãn chốt **13/15**. Các con số chịu ảnh hưởng của việc các nhãn được AI điền trước và v2 đã thấy nhãn cũ. Hai phép so sánh bên dưới phản ánh mốc tham chiếu AI ban đầu, trước quyết định mới của Hùng.
 
+Trên cùng 15 tin cuối, v1 khớp **15/15**, còn v2 khớp **13/15** với nhãn chốt hiện tại. Hai bất đồng của v2 là T01301 và T00350: v2 chọn `coc_loc`, còn nhãn chốt là `tu_hoi`. Lượt thử v2 không mù và không cho phép kết luận chất lượng tổng quát của prompt.
+
 ### Bảng đối chiếu v1 với nhãn chốt hiện tại
 
 Hàng là nhãn chốt hiện tại, cột là nhãn v1. Số khớp không phải ước lượng độ chính xác độc lập vì các nhãn được AI điền trước khi hai thành viên rà.
