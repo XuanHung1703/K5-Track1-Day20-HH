@@ -22,3 +22,5 @@ Cập nhật 4/12: Antigravity gắn nhãn 30 tin, theo ghi nhận trong bài l�
 Cập nhật tiếp theo: Codex bổ sung prompt v2 và rà 15 tin cuối. Lượt rà diễn ra sau khi đã thấy nhãn cũ, vì vậy kết quả chỉ là so sánh thăm dò với nhãn AI, không phải đánh giá mù hay nhãn người.
 
 Codex kiểm tra lại hai ảnh minh họa và phát hiện chúng hiển thị cùng một màn hình; liên kết ảnh bị sai phần mở rộng đã được sửa. Codex rà cách diễn giải mẫu số của hai chỉ số video và AI dựa trên các số đã có, và chạy 13 phép thử mã thành công. Lượt rà mẫu số không phải kiểm toán độc lập từ dữ liệu gốc.
+
+Hùng xác nhận đã đọc và đồng ý với 30 nhãn cột người 1. Theo Hùng, Hiếu cũng đã đọc và đồng ý với nhãn ở cột người 2. Hai cột được AI điền trước lượt rà này; xem chi tiết và giới hạn trong `3-labeling/agreement.md`.

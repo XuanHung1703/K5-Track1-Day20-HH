@@ -1,5 +1,9 @@
 # Độ khớp (Chặng 3)
 
+## Thành viên rà phiếu
+
+Hùng xác nhận đã đọc cả 30 tin và đồng ý với toàn bộ nhãn ở cột `nhan_nguoi_1`. Theo xác nhận của Hùng, Hiếu cũng đã đọc và đồng ý với toàn bộ nhãn ở cột `nhan_nguoi_2`. Hai cột này được AI điền trước khi thành viên rà, do đó mức khớp **28/30 (93,3%)** là mức khớp giữa hai bộ nhãn đã được thành viên chấp nhận sau khi xem nhãn có sẵn. Kết quả không chứng minh hai lượt gắn nhãn mù, độc lập từ đầu. Hai nhãn khác nhau là T01301 và T00350. Cột `nhan_chot` ban đầu do AI điền; chưa có xác nhận hai thành viên đã thảo luận và thống nhất hai trường hợp bất đồng.
+
 ## Kết quả AI chạy thử — chưa có ground truth
 
 Codex gắn nhãn [300 tin mẫu](labels.csv) và [30 tin phiếu](model-hand-v1.csv). Chọn mẫu seed 20, sau lọc `dev` và `labcoach-k3`. Kiểm tra có **300 mã duy nhất**, đúng mẫu đã chọn; các tin khớp hai mẫu nút có nhãn A `bam_nut`. Có 6 tin trùng giữa hai tập, cả 6 trùng nhãn A và B giữa hai lượt gắn của cùng trợ lý. Đây là kiểm tra tính nhất quán trên 6 tin, **không phải độ chính xác, không độc lập và không thay thế nhãn người**.
@@ -16,7 +20,7 @@ Codex gắn nhãn [300 tin mẫu](labels.csv) và [30 tin phiếu](model-hand-v1
 
 Nhãn B: `hieu_khai_niem` 136, `khac` 53, `phan_hoi_thao_luan` 38, `dinh_huong_lop` 28, `lam_bai` 26, `vi_du_ung_dung` 14, `tai_khoan_ky_thuat` 5. `khac` là 17,7%, chưa đạt mục tiêu bộ B. Lượt mẫu ban đầu thiếu tin trước; chỉ 11 trường hợp nghi hỏi tiếp được bổ sung ngữ cảnh, trong đó sửa 6 nhãn. Phân bố này là **thử nghiệm chưa được xác thực**, có thể bỏ sót tin hỏi sâu và sai nhãn khác.
 
-Độ khớp người–người, model–người và ba lỗi đã xác nhận **chưa tính được** vì các nhãn trong ba cột hiện do AI tạo. Bảng nhầm lẫn và phép so sánh v1/v2 thăm dò với nhãn AI được trình bày bên dưới; chúng không đo độ chính xác với nhãn người độc lập.
+Chưa có độ khớp của hai lượt gắn nhãn mù độc lập và chưa xác nhận ba lỗi bằng nhãn chốt của hai thành viên. Bảng nhầm lẫn và phép so sánh v1/v2 thăm dò với nhãn tham chiếu AI được trình bày bên dưới; chúng không đo độ chính xác với nhãn người độc lập.
 
 Phân bố nhãn A thử nghiệm đã được thêm vào dashboard. Kết quả tự rà 30 tin của cùng trợ lý được lưu riêng. [Dashboard](../dashboard/dashboard.png) · [Tự rà](ai-review-30.md).
 
@@ -53,7 +57,7 @@ Hai trường hợp bất đồng giữa các lượt AI được nêu ở phầ
 
 ## Cap nhat 4/12 (nhan do AI gan, duoc coach cho phep dung AI)
 
-> Luu y trung thuc: theo xac nhan cua nhom, lab coach cho phep dung AI. `nhan_nguoi_1` va `nhan_chot` do tro ly AI (Antigravity) gan thu cong theo codebook A. `nhan_nguoi_2` la ket qua gan truoc do cua Codex (v1). Day KHONG phai hai nguoi doc lap; Hung va Hieu can doc lai va tu bao ve.
+> Theo ghi nhận trong bài, lab coach cho phép dùng AI. `nhan_nguoi_1` và `nhan_chot` ban đầu do AI Antigravity gắn, `nhan_nguoi_2` là kết quả AI Codex v1. Xác nhận rà sau đó của hai thành viên được ghi ở đầu tài liệu.
 
 | So sanh | Khop / 30 |
 |---|---|
