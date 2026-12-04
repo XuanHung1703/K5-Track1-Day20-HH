@@ -39,6 +39,39 @@ Choose one provisional B label for the primary need:
 Use the need expressed, not an invented motivation; note uncertainty briefly.
 ```
 
+### Quy tắc và ví dụ đề xuất cho lần chạy sau
+
+Các bổ sung sau được viết sau khi đã chạy v1 và v2. Chưa áp dụng cho các kết quả đã lưu.
+
+```text
+Apply these tie-breakers in order:
+1. An exact known button template or an unmodified copied prompt is bam_nut;
+   mark a copied-prompt match as suspected when its origin is not observed.
+2. A message with a genuine reason, example, comparison or counterargument is
+   neu_y_rieng, including when it is phrased as a question.
+3. A follow-up requires a link to the same idea in available context. A new
+   subject or a near-repeat is tu_hoi; do not infer a link from a connector alone.
+4. A bare answer to a question is dap_ngan. A learning question is tu_hoi even
+   if short or phrased in a reply; a greeting or unintelligible fragment is
+   coc_loc. Model-identity probes and unrelated conversation are ngoai_bai.
+5. For B, choose discussion when the learner answers an AI classmate, exercise
+   support when tied to a task, account support for a system problem, course
+   orientation for resources, application for examples, then concept help.
+   Use khac only when no need is discernible or the request is outside learning.
+
+Synthetic examples, not learner data:
+- "Embedding là gì?" -> tu_hoi, hieu_khai_niem.
+- "Mình chọn B vì cách đó giữ được ngữ cảnh." -> neu_y_rieng, lam_bai
+  when the supplied context shows an exercise.
+- Following an explanation about embeddings: "Cho ví dụ khác đi" -> hoi_sau,
+  vi_du_ung_dung. Without that context, do not invent the connection.
+- "Vì sao mình chọn sai câu này?" -> bam_nut, lam_bai.
+- "ok" with no discernible learning need -> coc_loc, khac.
+- "Lớp học bắt đầu lúc nào?" -> tu_hoi, dinh_huong_lop.
+- "Không đăng nhập được" -> a label chosen from A by content and context,
+  tai_khoan_ky_thuat for B.
+```
+
 **Thực tế chạy:** với 30 tin phiếu có cung cấp tin trước của học viên; với mẫu 300, lượt đầu chỉ cung cấp tin hiện tại và lời AI được trả lời, chưa cung cấp đầy đủ tin trước. Sau đó lọc 11 trường hợp có từ nối và tin trước để xem thêm, sửa 6 nhãn A thành `hoi_sau`. Cách lọc chưa bao phủ mọi tin cần ngữ cảnh nên các nhãn vẫn có thể sai. Hai file kết quả là các lượt AI, không phải hai người.
 
 ## Prompt v2 thử nghiệm

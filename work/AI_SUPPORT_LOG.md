@@ -25,4 +25,6 @@ Codex kiểm tra lại hai ảnh minh họa và phát hiện chúng hiển thị
 
 Hùng xác nhận đã đọc bốn hồ sơ và cho biết Hiếu cũng đã đọc. Hùng cho biết giá trị 232 giây từng điền là nhập tùy ý. Phiếu đã được điền lại bằng kết quả tính từ log. Sau đó Hùng xác nhận Hùng và Hiếu đều đã kiểm tay 10 cặp; bảng kết quả riêng của từng thành viên chưa được ghi lại.
 
+Rà bổ sung 53 tin từng được gắn `khac` trong mẫu 300. Một số tin thiếu ngữ cảnh có thể liên quan đến học tập; chưa đổi nhãn hay báo tỷ lệ mới. Bổ sung ví dụ và quy tắc đề xuất cho lần chạy sau, giữ nguyên prompt và kết quả của các lượt trước.
+
 Hùng xác nhận đã đọc và đồng ý với 30 nhãn cột người 1. Theo Hùng, Hiếu cũng đã đọc và đồng ý với nhãn ở cột người 2. Hai cột được AI điền trước lượt rà này; xem chi tiết và giới hạn trong `3-labeling/agreement.md`.

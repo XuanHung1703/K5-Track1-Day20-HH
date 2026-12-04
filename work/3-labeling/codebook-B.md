@@ -15,3 +15,5 @@
 Một tin chỉ chọn một nhu cầu chính theo thứ tự ưu tiên ở cột phân biệt; quy tắc còn cần con người kiểm tra. Trong 50 tin đầu, `khac` là **6/50 = 12%**, vượt mục tiêu dưới 10%; trên 300 tin là **53/300 = 17,7%**. Không gộp hay đổi nhãn chỉ để đạt ngưỡng; cần xem lại cách thiết kế bộ B với nhóm.
 
 Đối chiếu nhãn A trong 53 tin `khac` của mẫu 300 cho thấy 27 tin là `coc_loc`, 25 tin là `ngoai_bai` và một tin là `dap_ngan`. Các nhóm này cho thấy vì sao cần xem lại trường hợp không thể xác định nhu cầu và trường hợp không nhằm học tập. Số đếm sử dụng nhãn A do model tạo, nên cần đọc nội dung và ngữ cảnh trước khi sửa nhãn B. Không thể suy ra phân loại nhu cầu chỉ từ nhãn A.
+
+Rà lại nội dung 53 tin trong mẫu cho thấy nhóm này có lời chào hoặc xác nhận ngắn, câu không rõ ý, yêu cầu ngoài bài và câu thử hành vi của trợ giảng. Một số tin có thể liên quan đến việc học nhưng thiếu ngữ cảnh để xác định nhu cầu, ví dụ T00352 và T00393. Cần xem ngữ cảnh trước khi chuyển chúng sang nhóm nhu cầu học. Chưa gắn lại 300 tin nên tỷ lệ `khac` vẫn là 17,7%; không thể khẳng định bộ B đạt ngưỡng dưới 10%.
