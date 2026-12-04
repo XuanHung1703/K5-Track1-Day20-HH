@@ -11,7 +11,7 @@
 
 **Nhận xét :** Ví dụ hoàn tiền giúp phân biệt hai việc dễ nhầm: kiểm tra một yêu cầu có hợp lệ và quyết định ai có quyền phê duyệt. Điểm dễ hiểu sai khi đọc log là câu hỏi tự điền từ slide có thể trông giống câu người học tự viết. Tương tự, log có thể ghi nhận lượt nhờ Snoop nhận xét Sổ, nhưng riêng sự kiện đó chưa chứng minh người học đã nắm được bài.
 
-Phần này đối chiếu các thao tác trên Preclass với từ điển dữ liệu. Hùng xác nhận đã tự dùng thử Preclass. Ảnh và các quan sát chi tiết bên dưới được ghi trong lượt kiểm tra riêng do Codex thực hiện trên tài khoản Hùng.
+Phần này đối chiếu các thao tác trên Preclass với từ điển dữ liệu. Hùng xác nhận ảnh trải nghiệm cá nhân của Hùng và Hiếu ở mục minh chứng bên dưới. Các quan sát ở phần kiểm tra riêng được thực hiện trên tài khoản Hùng.
 
 ## Bản đồ dấu vết
 
@@ -57,14 +57,15 @@ Nhìn chung, trải nghiệm sử dụng cho thấy Preclass không chỉ hỗ t
 
 ### Minh chứng từ lượt tự trải nghiệm của hai thành viên
 
-| Thành viên | Đã ghi nhận | Cần bổ sung |
-|---|---|---|
-| Hùng | Hùng xác nhận đã tự dùng thử Preclass. | Chưa xác định được ảnh và nhận xét riêng gắn với lượt tự làm. |
-| Hiếu | Repo có ảnh đặt tên theo Hiếu. | Chưa xác định được ảnh và nhận xét riêng gắn với lượt tự làm của Hiếu. |
+Hùng cung cấp hai ảnh dưới đây và xác nhận ảnh thứ nhất là của Hùng, ảnh thứ hai là của Hiếu.
 
-Hai tệp `snoop-hung.jpg` và `snoop-hieu.png` hiển thị cùng một màn hình hỏi đáp. Chúng không chứng minh được hai lượt trải nghiệm khác nhau. Ảnh minh họa câu hỏi về cách mô hình dự đoán từ tiếp theo, khác câu hỏi hoàn tiền ở phần mô tả lượt dùng app.
+**Hùng** hỏi Snoop “llm là gì”. Câu trả lời giải thích LLM là mô hình ngôn ngữ lớn và phân biệt mô hình với chatbot.
 
-![Ảnh hỏi đáp Snoop, tệp thứ hai](img/snoop-hieu.png)
+![Câu hỏi và câu trả lời Snoop của Hùng](img/snoop-hung-personal.png)
+
+**Hiếu** hỏi Snoop “llm sinh văn bản bằng cách nào”. Câu trả lời mô tả quá trình dự đoán token, nối token vào ngữ cảnh và lặp lại.
+
+![Câu hỏi và câu trả lời Snoop của Hiếu](img/snoop-hieu-personal.png)
 
 Theo [hướng dẫn Chặng 1](../docs/1-understand-product.md#dùng-thử), mỗi bạn xem ít nhất 3 phút, làm câu hỏi giữa video nếu có, hỏi Snoop, trả lời một bạn học AI, thử bôi đen và bấm **Hỏi tutor** nếu bài có slide, rồi viết một ý trong Sổ và nhờ Snoop nhận xét. Khi ghi nhận xét, chỉ cần nêu chỗ cụ thể mà câu trả lời giúp hiểu rõ hơn hoặc vẫn chưa giải đáp được.
 
