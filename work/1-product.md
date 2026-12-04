@@ -29,12 +29,11 @@ Trong Sổ hiểu bài, Codex viết một ý phân biệt AI, machine learning 
 
 ### Lượt dùng thử Ngày 11 trên Microsoft Edge
 
-Codex tiếp tục trên tài khoản Hùng, trong bài **Một ticket, ba chân**. Video phát đến **03:34** và dừng ở checkpoint. Codex chọn **B** và Preclass xác nhận **Chính xác**. Đây là kết quả của một lượt trả lời thử do Codex thực hiện.
+Codex dùng tài khoản Hùng để thử bài **Một ticket, ba chân**. Video dừng ở câu hỏi giữa bài lúc **03:34**. Codex chọn **B** và Preclass báo **Chính xác**.
 
-- **Trao đổi với Snoop.** Codex hỏi khác biệt giữa guardrail tự động và bước người duyệt. Phản hồi phân biệt hai quyết định bằng một ví dụ hoàn tiền có số cụ thể, đồng thời gắn ba liên kết về phần bài giảng liên quan. Ví dụ giúp làm rõ vì sao một yêu cầu vượt giới hạn bị chặn còn yêu cầu trong giới hạn vẫn có thể cần duyệt.
-- **Bôi đen slide.** Sau khi chọn chữ và bấm **Hỏi tutor**, ô chat tự điền câu yêu cầu giải thích đoạn đã chọn và gắn chế độ hỏi riêng Snoop. Quy trình này cho thấy cách một câu có nội dung học tập vẫn có thể xuất phát từ nút gợi ý.
-- **Trả lời bạn học AI.** Codex trả lời Naveen trong đúng luồng rằng địa chỉ do người ngoài viết trong ticket không nên quyết định người nhận. Giao diện hiển thị tin đã gửi dưới dạng trả lời Naveen.
-- **Sổ hiểu bài.** Lần đầu, Snoop báo **Cần củng cố** và yêu cầu nêu rõ hậu quả khó hoàn tác. Codex bổ sung ví dụ và giải thích phạm vi thiệt hại khi cấp thêm quyền. Sau lần nhận xét thứ hai, giao diện báo **Hiểu tốt**. Kết quả này cho thấy vòng phản hồi và sửa bài hoạt động trong lượt thử. Để đo mức hiểu bài của học viên, cần một phép chấm độc lập.
+Ví dụ hoàn tiền của Snoop làm rõ chỗ dễ nhầm giữa quy tắc tự động và bước người duyệt. Yêu cầu vượt giới hạn bị chặn ngay, còn yêu cầu trong giới hạn vẫn có thể phải chờ người duyệt. Snoop cũng đưa ba mốc để xem lại phần giải thích. Khi bôi đen một đoạn slide rồi bấm **Hỏi tutor**, ô chat tự điền câu xin giải thích đoạn đó. Một câu hỏi đầy đủ trong log vì thế vẫn có thể bắt đầu từ nút gợi ý. Trong luồng chat với Naveen, Codex giải thích vì sao địa chỉ ghi trong ticket không nên quyết định người nhận của hệ thống.
+
+Trong Sổ hiểu bài, nhận xét đầu tiên là **Cần củng cố**. Bản viết đã phân biệt được lỗi của chatbot và agent, nhưng còn thiếu ví dụ về hậu quả khó hoàn tác. Codex bổ sung ví dụ này và giải thích việc cấp thêm quyền có thể làm thiệt hại lan rộng. Khi gửi lại, Snoop báo **Hiểu tốt**. Điểm hữu ích của lượt thử là Snoop chỉ rõ chỗ cần sửa, để người dùng biết nên bổ sung gì. Mức nhận xét này vẫn cần một phép chấm độc lập nếu dùng để đo mức hiểu bài của học viên.
 
 **Tình trạng minh chứng cá nhân:** Hùng chưa trực tiếp trải nghiệm. Chưa có minh chứng trải nghiệm của Hiếu trong repo. Trải nghiệm sản phẩm do từng thành viên thực hiện vẫn là yêu cầu riêng của đề.
 
