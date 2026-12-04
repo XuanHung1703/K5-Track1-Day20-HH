@@ -1,6 +1,6 @@
-# Chặng 1 · Phân tích nháp
+# Chặng 1 · Hiểu sản phẩm
 
-Bản nháp: hai thành viên cần tự trải nghiệm và bổ sung ảnh thật.
+Phần này ghi lại lượt dùng thử của Codex trên tài khoản Hùng và đối chiếu với từ điển dữ liệu. Chưa có bản ghi trải nghiệm do các thành viên trực tiếp thực hiện.
 
 ## Bản đồ dấu vết
 
@@ -14,21 +14,17 @@ Bản nháp: hai thành viên cần tự trải nghiệm và bổ sung ảnh th�
 | Bạn học AI lên tiếng | `06_ai_classmate_messages.csv` | `agent`, `loi_ai_ma`, `vi_tri_trong_video_giay` | Biết lời xuất hiện, không chứng minh học viên đọc hoặc phản hồi. |
 | Viết sổ và nhờ nhận xét | `07_notebook_entries.csv`, `08_notebook_events.csv` | `y_chinh`, `che_do`, `so_lan_nho_nhan_xet`, `su_kien` | Có dấu vết viết và nhận xét; không chắc hiểu đúng và ghi nhớ lâu. |
 
-## Trải nghiệm thử
+## Lượt dùng thử trên Preclass
 
-Trợ lý đã dùng tài khoản đang mở để hỏi Snoop về dự đoán token và khả năng trả lời sai. Snoop giải thích sinh token theo xác suất và dẫn tới các đoạn bài giảng. Câu trả lời giúp nắm ý chính; nhận định không tra kho sự thật cần được hiểu theo ngữ cảnh mô hình đơn thuần vì một hệ thống có thể bổ sung truy xuất ngoài.
+Ngày 04/12/2026, Codex phát bài Ngày 1 đến **03:45**. Trong khung trao đổi, Codex trả lời Naveen về sự khác biệt giữa phân loại email rác và tạo ảnh. Naveen tiếp tục hỏi cách phân loại một hệ thống có thể làm cả hai việc, rồi Snoop tham gia trao đổi.
 
-Trợ lý cũng thử viết về AI, machine learning và LLM trong Sổ hiểu bài. Snoop trả “Hiểu tốt” và gợi ý phân biệt LLM với chatbot và toàn bộ AI tạo sinh. Đây là thao tác của trợ lý, không phải bằng chứng Hùng hoặc Hiếu đã tự trải nghiệm.
+Codex hỏi Snoop cách LLM dự đoán token tiếp theo và vì sao câu trả lời có thể sai. Snoop giải thích việc chấm xác suất, chọn token, thêm vào ngữ cảnh và lặp lại. Phản hồi làm rõ vì sao văn bản trôi chảy vẫn có thể sai và đưa các mốc xem lại bài giảng. Câu trả lời sẽ chính xác hơn nếu nói rõ rằng một ứng dụng có thể cấp công cụ tra cứu cho mô hình.
 
-### Trải nghiệm trên tài khoản của Hùng do trợ lý thực hiện
+Trong Sổ hiểu bài, Codex viết một ý phân biệt AI, machine learning và LLM. Snoop đánh dấu “Hiểu tốt” rồi gợi ý phân biệt LLM với chatbot và AI tạo sinh. Giao diện cũng nói nhận xét này không tính vào điểm hay mức nắm vững. Vì vậy, bài phân tích dùng lượt viết và lượt nhận xét để đo hành vi sử dụng sổ.
 
-- Ngày 04/12/2026, trợ lý phát bài Ngày 1 đến mốc 03:45; đồng hồ phát hiển thị tiến độ, không chứng minh Hùng đã tự xem hoặc nghe.
-- Trợ lý trả lời bạn học AI Naveen: phân loại email rác và tạo ảnh là hai tác vụ khác nhau. Naveen tiếp tục hỏi về một hệ có thể làm nhiều tác vụ; sau đó Snoop phản hồi trong cuộc trao đổi.
-- Câu hỏi Snoop về cách LLM dự đoán token và phản hồi của Snoop được ghi lại trong ảnh dưới đây. Đánh giá của trợ lý: phản hồi giúp nắm ý dự đoán token và nguy cơ sai; phần nói mô hình không tra sự thật chỉ nên áp dụng cho mô hình thuần, vì một hệ thống có thể bổ sung truy xuất.
+![Câu hỏi và phản hồi Snoop trong lượt dùng thử của Codex](img/snoop-hung.jpg)
 
-![Câu hỏi và phản hồi Snoop trên tài khoản của Hùng](img/snoop-hung.jpg)
-
-**Còn thiếu:** Hùng tự xem lại và ghi nhận xét của mình; Hiếu tự trải nghiệm, bổ sung ảnh và nhận xét riêng. Cả hai cần xác nhận các phần chung.
+**Tình trạng minh chứng cá nhân:** Hùng chưa trực tiếp trải nghiệm. Chưa có minh chứng trải nghiệm của Hiếu trong repo. Trải nghiệm sản phẩm do từng thành viên thực hiện vẫn là yêu cầu riêng của đề.
 
 ## Core Action Card
 
