@@ -2,7 +2,9 @@
 
 ## Thành viên rà phiếu
 
-Hùng xác nhận đã đọc cả 30 tin và đồng ý với toàn bộ nhãn ở cột `nhan_nguoi_1`. Theo xác nhận của Hùng, Hiếu cũng đã đọc và đồng ý với toàn bộ nhãn ở cột `nhan_nguoi_2`. Hai cột này được AI điền trước khi thành viên rà, do đó mức khớp **28/30 (93,3%)** là mức khớp giữa hai bộ nhãn đã được thành viên chấp nhận sau khi xem nhãn có sẵn. Kết quả không chứng minh hai lượt gắn nhãn mù, độc lập từ đầu. Hai nhãn khác nhau là T01301 và T00350. Cột `nhan_chot` ban đầu do AI điền; chưa có xác nhận hai thành viên đã thảo luận và thống nhất hai trường hợp bất đồng.
+Hùng xác nhận đã đọc cả 30 tin và đồng ý với toàn bộ nhãn ở cột `nhan_nguoi_1`. Theo xác nhận của Hùng, Hiếu cũng đã đọc và đồng ý với toàn bộ nhãn ở cột `nhan_nguoi_2`. Hai cột này được AI điền trước khi thành viên rà, do đó mức khớp **28/30 (93,3%)** là mức khớp giữa hai bộ nhãn đã được thành viên chấp nhận sau khi xem nhãn có sẵn. Kết quả không chứng minh hai lượt gắn nhãn mù, độc lập từ đầu. Hùng chọn nhãn chốt `tu_hoi` cho hai trường hợp bất đồng T01301 và T00350. 28 nhãn chốt còn lại được giữ theo nhãn AI ban đầu trùng với hai cột đã được xác nhận.
+
+Sau cập nhật này, model v1 trùng nhãn chốt **30/30**. Hai cột nhãn ban đầu vẫn khớp nhau **28/30**. Model v2 trên 15 tin cuối trùng nhãn chốt **13/15**. Các con số chịu ảnh hưởng của việc các nhãn được AI điền trước và v2 đã thấy nhãn cũ. Hai phép so sánh bên dưới phản ánh mốc tham chiếu AI ban đầu, trước quyết định mới của Hùng.
 
 ## Kết quả AI chạy thử — chưa có ground truth
 
